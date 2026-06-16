@@ -1,0 +1,1471 @@
+employee_id,age,age_group,gender,marital_status,education,education_field,education_label,distance_from_home,num_companies_worked,total_working_years
+1,41,40-50,Female,Single,2,Life Sciences,College,1,8,8
+2,49,40-50,Male,Married,1,Life Sciences,Below College,8,1,10
+4,37,30-40,Male,Single,2,Other,College,2,6,7
+5,33,30-40,Female,Married,4,Life Sciences,Master,3,1,8
+7,27,<30,Male,Married,1,Medical,Below College,2,9,6
+8,32,30-40,Male,Single,2,Life Sciences,College,2,0,8
+10,59,50+,Female,Married,3,Medical,Bachelor,3,4,12
+11,30,30-40,Male,Divorced,1,Life Sciences,Below College,24,1,1
+12,38,30-40,Male,Single,3,Life Sciences,Bachelor,23,0,10
+13,36,30-40,Male,Married,3,Medical,Bachelor,27,6,17
+14,35,30-40,Male,Married,3,Medical,Bachelor,16,0,6
+15,29,<30,Female,Single,2,Life Sciences,College,15,0,10
+16,31,30-40,Male,Divorced,1,Life Sciences,Below College,26,1,5
+18,34,30-40,Male,Divorced,2,Medical,College,19,0,3
+19,28,<30,Male,Single,3,Life Sciences,Bachelor,24,5,6
+20,29,<30,Female,Divorced,4,Life Sciences,Master,21,1,10
+21,32,30-40,Male,Divorced,2,Life Sciences,College,5,0,7
+22,22,<30,Male,Divorced,2,Medical,College,16,1,1
+23,53,50+,Female,Married,4,Life Sciences,Master,2,2,31
+24,38,30-40,Male,Single,3,Life Sciences,Bachelor,2,5,6
+26,24,<30,Female,Divorced,2,Other,College,11,0,5
+27,36,30-40,Male,Single,4,Life Sciences,Master,9,7,10
+28,34,30-40,Female,Single,4,Life Sciences,Master,7,0,13
+30,21,<30,Male,Single,2,Life Sciences,College,15,1,0
+31,34,30-40,Male,Single,1,Medical,Below College,6,2,8
+32,53,50+,Female,Divorced,3,Other,Bachelor,5,4,26
+33,32,30-40,Female,Single,1,Life Sciences,Below College,16,1,10
+35,42,40-50,Male,Married,4,Marketing,Master,8,0,10
+36,44,40-50,Female,Married,4,Medical,Master,7,3,24
+38,46,40-50,Female,Single,4,Marketing,Master,2,3,22
+39,33,30-40,Male,Single,3,Medical,Bachelor,2,4,7
+40,44,40-50,Male,Married,4,Other,Master,10,2,9
+41,30,30-40,Male,Single,2,Medical,College,9,1,10
+42,39,30-40,Male,Married,3,Technical Degree,Bachelor,5,3,19
+45,24,<30,Male,Married,3,Medical,Bachelor,1,2,6
+46,43,40-50,Female,Divorced,2,Medical,College,2,1,6
+47,50,40-50,Male,Married,2,Marketing,College,3,1,3
+49,35,30-40,Female,Married,3,Marketing,Bachelor,2,1,2
+51,36,30-40,Female,Married,4,Life Sciences,Master,5,9,6
+52,33,30-40,Female,Married,3,Life Sciences,Bachelor,1,2,10
+53,35,30-40,Male,Divorced,2,Other,College,4,1,1
+54,27,<30,Female,Divorced,4,Life Sciences,Master,2,1,1
+55,26,<30,Male,Single,3,Life Sciences,Bachelor,25,1,1
+56,27,<30,Male,Single,3,Life Sciences,Bachelor,8,1,9
+57,30,30-40,Female,Single,2,Medical,College,1,1,12
+58,41,40-50,Female,Married,3,Technical Degree,Bachelor,12,1,23
+60,34,30-40,Male,Single,4,Marketing,Master,23,0,10
+61,37,30-40,Male,Married,2,Life Sciences,College,19,4,8
+62,46,40-50,Male,Single,4,Marketing,Master,5,4,14
+63,35,30-40,Male,Married,1,Life Sciences,Below College,8,1,1
+64,48,40-50,Male,Single,2,Life Sciences,College,1,9,23
+65,28,<30,Male,Single,4,Technical Degree,Master,5,1,2
+68,44,40-50,Female,Divorced,5,Marketing,Doctor,1,5,9
+70,35,30-40,Male,Married,2,Medical,College,11,2,10
+72,26,<30,Female,Married,3,Marketing,Bachelor,23,7,5
+73,33,30-40,Female,Single,2,Life Sciences,College,1,1,15
+74,35,30-40,Male,Married,5,Life Sciences,Doctor,18,1,9
+75,35,30-40,Female,Married,4,Medical,Master,23,3,4
+76,31,30-40,Male,Divorced,4,Life Sciences,Master,7,3,10
+77,37,30-40,Male,Divorced,4,Life Sciences,Master,1,1,7
+78,32,30-40,Male,Married,3,Medical,Bachelor,1,1,9
+79,38,30-40,Female,Single,5,Life Sciences,Doctor,29,1,10
+80,50,40-50,Female,Divorced,2,Medical,College,7,5,29
+81,59,50+,Female,Single,3,Life Sciences,Bachelor,25,7,28
+83,36,30-40,Female,Divorced,3,Technical Degree,Bachelor,8,1,17
+84,55,50+,Female,Divorced,3,Medical,Bachelor,8,2,21
+85,36,30-40,Male,Single,3,Life Sciences,Bachelor,11,1,6
+86,45,40-50,Male,Divorced,3,Life Sciences,Bachelor,7,2,25
+88,35,30-40,Male,Married,3,Medical,Bachelor,1,4,5
+90,36,30-40,Male,Married,3,Medical,Bachelor,9,0,2
+91,59,50+,Female,Single,1,Life Sciences,Below College,1,7,20
+94,29,<30,Male,Married,3,Life Sciences,Bachelor,2,0,6
+95,31,30-40,Male,Single,4,Medical,Master,1,1,1
+96,32,30-40,Male,Married,3,Life Sciences,Bachelor,1,1,10
+97,36,30-40,Female,Married,3,Life Sciences,Bachelor,6,3,5
+98,31,30-40,Female,Single,4,Life Sciences,Master,8,1,11
+100,35,30-40,Male,Single,4,Marketing,Master,1,0,16
+101,45,40-50,Male,Married,4,Other,Master,6,4,17
+102,37,30-40,Male,Single,4,Medical,Master,7,4,16
+103,46,40-50,Male,Divorced,2,Medical,College,5,8,16
+104,30,30-40,Male,Married,1,Life Sciences,Below College,1,1,10
+105,35,30-40,Male,Single,3,Medical,Bachelor,1,1,6
+106,55,50+,Male,Married,2,Life Sciences,College,1,3,24
+107,38,30-40,Female,Divorced,3,Medical,Bachelor,6,7,17
+110,34,30-40,Male,Married,2,Medical,College,1,1,5
+112,56,50+,Male,Single,3,Life Sciences,Bachelor,7,4,37
+113,23,<30,Male,Divorced,1,Technical Degree,Below College,2,3,3
+116,51,50+,Male,Married,4,Life Sciences,Master,9,3,10
+117,30,30-40,Male,Married,3,Life Sciences,Bachelor,2,1,11
+118,46,40-50,Male,Single,2,Medical,College,9,1,9
+119,40,30-40,Male,Married,4,Life Sciences,Master,1,1,22
+120,51,50+,Male,Single,4,Marketing,Master,21,0,11
+121,30,30-40,Female,Divorced,2,Medical,College,4,1,11
+124,46,40-50,Male,Married,3,Medical,Bachelor,1,2,21
+125,32,30-40,Male,Single,4,Medical,Master,6,1,12
+126,54,50+,Female,Married,4,Technical Degree,Master,2,9,16
+128,24,<30,Female,Married,2,Other,College,3,0,4
+129,28,<30,Male,Married,3,Medical,Bachelor,4,1,5
+131,58,50+,Male,Single,4,Medical,Master,10,0,38
+132,44,40-50,Male,Married,3,Medical,Bachelor,23,4,17
+133,37,30-40,Male,Divorced,4,Human Resources,Master,6,4,7
+134,32,30-40,Male,Single,1,Life Sciences,Below College,1,1,1
+137,20,<30,Female,Single,3,Life Sciences,Bachelor,6,1,1
+138,34,30-40,Female,Single,4,Other,Master,6,1,16
+139,37,30-40,Male,Divorced,2,Life Sciences,College,2,5,17
+140,59,50+,Female,Married,4,Human Resources,Master,2,9,30
+141,50,40-50,Female,Married,3,Life Sciences,Bachelor,1,3,28
+142,25,<30,Male,Single,3,Marketing,Bachelor,5,1,6
+143,25,<30,Male,Married,1,Medical,Below College,7,1,2
+144,22,<30,Female,Single,3,Medical,Bachelor,15,1,1
+145,51,50+,Female,Single,4,Medical,Master,1,3,23
+147,34,30-40,Male,Single,3,Life Sciences,Bachelor,7,1,9
+148,54,50+,Female,Single,3,Human Resources,Bachelor,26,2,23
+150,24,<30,Male,Married,1,Life Sciences,Below College,18,0,6
+151,34,30-40,Female,Divorced,4,Life Sciences,Master,6,6,12
+152,37,30-40,Male,Single,3,Life Sciences,Bachelor,3,2,12
+153,34,30-40,Female,Single,3,Medical,Bachelor,5,2,14
+154,36,30-40,Female,Married,2,Technical Degree,College,11,0,10
+155,36,30-40,Female,Divorced,2,Life Sciences,College,3,5,7
+158,43,40-50,Male,Married,2,Life Sciences,College,26,1,25
+159,30,30-40,Male,Divorced,3,Life Sciences,Bachelor,23,1,10
+160,33,30-40,Male,Married,2,Marketing,College,22,0,8
+161,56,50+,Female,Married,4,Life Sciences,Master,14,9,7
+162,51,50+,Male,Single,3,Life Sciences,Bachelor,6,7,23
+163,31,30-40,Male,Married,4,Life Sciences,Master,6,4,12
+164,26,<30,Female,Married,3,Other,Bachelor,6,1,5
+165,58,50+,Female,Married,4,Medical,Master,23,1,40
+167,19,<30,Male,Single,1,Marketing,Below College,22,1,0
+169,22,<30,Male,Married,1,Technical Degree,Below College,2,0,3
+170,49,40-50,Female,Married,4,Medical,Master,20,1,16
+171,43,40-50,Female,Single,3,Medical,Bachelor,28,4,18
+174,50,40-50,Female,Single,3,Marketing,Bachelor,12,4,16
+175,31,30-40,Female,Married,3,Life Sciences,Bachelor,20,3,4
+176,41,40-50,Male,Divorced,1,Life Sciences,Below College,9,3,12
+177,26,<30,Female,Married,1,Life Sciences,Below College,25,1,8
+178,36,30-40,Male,Divorced,2,Medical,College,6,6,7
+179,51,50+,Male,Single,4,Life Sciences,Master,8,2,18
+182,39,30-40,Female,Married,4,Life Sciences,Master,4,4,17
+183,25,<30,Male,Married,3,Life Sciences,Bachelor,28,2,6
+184,30,30-40,Male,Married,3,Human Resources,Bachelor,9,0,12
+190,32,30-40,Female,Single,3,Medical,Bachelor,9,7,10
+192,45,40-50,Male,Single,3,Medical,Bachelor,29,5,9
+193,38,30-40,Female,Single,5,Technical Degree,Doctor,3,3,19
+194,30,30-40,Female,Single,3,Life Sciences,Bachelor,18,1,5
+195,32,30-40,Male,Divorced,2,Medical,College,9,0,9
+197,30,30-40,Female,Divorced,3,Technical Degree,Bachelor,5,5,8
+198,30,30-40,Male,Single,1,Medical,Below College,2,0,6
+199,41,40-50,Male,Divorced,3,Life Sciences,Bachelor,10,4,21
+200,41,40-50,Male,Married,4,Life Sciences,Master,9,2,7
+201,19,<30,Female,Single,1,Medical,Below College,3,1,1
+202,40,30-40,Female,Divorced,3,Medical,Bachelor,26,1,20
+204,35,30-40,Male,Married,5,Marketing,Doctor,1,1,10
+205,53,50+,Male,Married,2,Marketing,College,6,2,13
+206,45,40-50,Male,Divorced,3,Life Sciences,Bachelor,9,8,20
+207,32,30-40,Female,Single,3,Marketing,Bachelor,8,1,9
+208,29,<30,Male,Married,1,Technical Degree,Below College,1,1,10
+211,51,50+,Male,Married,4,Medical,Master,7,2,10
+214,58,50+,Female,Married,3,Medical,Bachelor,9,4,9
+215,40,30-40,Male,Married,4,Marketing,Master,4,7,15
+216,34,30-40,Female,Married,4,Marketing,Master,2,6,6
+217,22,<30,Male,Married,1,Medical,Below College,19,1,2
+218,27,<30,Male,Divorced,3,Medical,Bachelor,9,6,6
+221,28,<30,Male,Married,3,Medical,Bachelor,21,1,5
+223,57,50+,Male,Divorced,2,Life Sciences,College,24,3,12
+224,27,<30,Male,Divorced,3,Medical,Bachelor,3,1,1
+226,50,40-50,Female,Single,3,Life Sciences,Bachelor,11,3,21
+227,41,40-50,Male,Divorced,3,Life Sciences,Bachelor,14,4,13
+228,30,30-40,Female,Married,3,Life Sciences,Bachelor,5,2,12
+230,38,30-40,Female,Single,4,Life Sciences,Master,1,4,12
+231,32,30-40,Male,Single,5,Life Sciences,Doctor,6,3,8
+233,27,<30,Male,Married,3,Technical Degree,Bachelor,17,0,6
+235,19,<30,Female,Single,1,Technical Degree,Below College,1,0,1
+238,36,30-40,Male,Single,2,Medical,College,3,4,13
+239,30,30-40,Male,Divorced,3,Medical,Bachelor,9,1,12
+240,45,40-50,Female,Divorced,2,Life Sciences,College,4,4,9
+241,56,50+,Female,Divorced,3,Life Sciences,Bachelor,8,4,19
+242,33,30-40,Male,Single,3,Life Sciences,Bachelor,2,0,4
+243,19,<30,Male,Single,3,Life Sciences,Bachelor,2,1,1
+244,46,40-50,Female,Divorced,2,Marketing,College,1,1,24
+245,38,30-40,Female,Single,2,Life Sciences,College,9,1,2
+246,31,30-40,Female,Married,1,Medical,Below College,12,8,7
+247,34,30-40,Female,Single,2,Medical,College,27,2,9
+248,41,40-50,Female,Single,2,Marketing,College,20,1,4
+249,50,40-50,Male,Married,3,Medical,Bachelor,1,2,5
+250,53,50+,Female,Divorced,2,Medical,College,13,1,5
+252,33,30-40,Female,Married,3,Medical,Bachelor,14,1,8
+253,40,30-40,Female,Married,1,Medical,Below College,4,1,21
+254,55,50+,Male,Single,4,Medical,Master,14,8,36
+256,34,30-40,Male,Married,1,Life Sciences,Below College,2,1,10
+258,51,50+,Female,Single,3,Medical,Bachelor,3,3,21
+259,52,50+,Male,Married,4,Life Sciences,Master,1,0,34
+260,27,<30,Female,Single,3,Medical,Bachelor,9,1,7
+261,35,30-40,Male,Married,2,Life Sciences,College,23,3,8
+262,43,40-50,Male,Divorced,3,Medical,Bachelor,7,4,7
+264,45,40-50,Male,Married,2,Medical,College,2,9,22
+267,37,30-40,Male,Married,3,Life Sciences,Bachelor,21,1,8
+269,35,30-40,Female,Single,3,Medical,Bachelor,2,5,10
+270,42,40-50,Female,Divorced,2,Medical,College,21,2,11
+271,38,30-40,Male,Married,4,Life Sciences,Master,2,9,14
+273,38,30-40,Male,Married,3,Technical Degree,Bachelor,29,3,9
+274,27,<30,Male,Married,1,Technical Degree,Below College,1,5,6
+275,49,40-50,Male,Divorced,4,Life Sciences,Master,18,1,7
+277,34,30-40,Male,Divorced,4,Medical,Master,10,1,5
+281,40,30-40,Male,Married,2,Medical,College,19,8,15
+282,38,30-40,Male,Married,1,Medical,Below College,29,7,17
+283,29,<30,Female,Married,3,Marketing,Bachelor,27,1,10
+284,22,<30,Male,Divorced,3,Life Sciences,Bachelor,5,1,4
+286,36,30-40,Female,Single,1,Medical,Below College,18,1,8
+287,40,30-40,Male,Married,5,Life Sciences,Doctor,9,9,5
+288,46,40-50,Male,Divorced,4,Medical,Master,1,7,17
+291,32,30-40,Male,Married,4,Medical,Master,4,1,14
+292,30,30-40,Male,Single,1,Life Sciences,Below College,1,1,12
+293,27,<30,Female,Single,3,Life Sciences,Bachelor,20,1,7
+296,51,50+,Male,Married,4,Life Sciences,Master,8,5,16
+297,30,30-40,Female,Single,3,Technical Degree,Bachelor,3,5,8
+298,41,40-50,Female,Single,3,Life Sciences,Bachelor,6,3,16
+299,30,30-40,Female,Single,4,Marketing,Master,26,5,9
+300,29,<30,Male,Single,3,Technical Degree,Bachelor,1,0,7
+302,45,40-50,Female,Single,3,Medical,Bachelor,6,6,23
+303,54,50+,Female,Married,3,Marketing,Bachelor,3,2,16
+304,36,30-40,Male,Single,2,Life Sciences,College,5,8,16
+305,33,30-40,Female,Married,4,Medical,Master,4,6,7
+306,37,30-40,Male,Divorced,3,Other,Bachelor,11,1,10
+307,38,30-40,Male,Divorced,3,Life Sciences,Bachelor,3,0,17
+308,31,30-40,Male,Married,4,Medical,Master,1,0,6
+309,59,50+,Male,Married,3,Life Sciences,Bachelor,3,3,7
+311,37,30-40,Male,Divorced,4,Marketing,Master,4,4,13
+312,29,<30,Female,Married,1,Medical,Below College,1,1,11
+314,35,30-40,Female,Single,3,Marketing,Bachelor,1,1,10
+315,29,<30,Male,Single,1,Medical,Below College,18,1,4
+316,52,50+,Female,Single,3,Life Sciences,Bachelor,2,7,6
+319,42,40-50,Male,Married,2,Technical Degree,College,4,1,22
+321,59,50+,Male,Married,2,Medical,College,6,8,7
+323,50,40-50,Female,Divorced,4,Medical,Master,1,3,32
+325,33,30-40,Male,Married,3,Medical,Bachelor,14,5,8
+327,43,40-50,Female,Married,3,Marketing,Bachelor,16,5,22
+328,33,30-40,Female,Married,2,Life Sciences,College,2,7,13
+329,52,50+,Male,Single,4,Life Sciences,Master,2,1,33
+330,32,30-40,Female,Married,2,Life Sciences,College,4,2,6
+331,32,30-40,Male,Single,3,Life Sciences,Bachelor,1,0,4
+332,39,30-40,Female,Divorced,4,Medical,Master,1,7,7
+333,32,30-40,Male,Married,4,Marketing,Master,26,0,4
+334,41,40-50,Male,Divorced,2,Life Sciences,College,19,2,17
+335,40,30-40,Male,Divorced,2,Technical Degree,College,24,1,9
+336,45,40-50,Male,Married,3,Other,Bachelor,1,0,25
+337,31,30-40,Male,Divorced,4,Medical,Master,3,9,9
+338,33,30-40,Female,Married,4,Life Sciences,Master,5,1,2
+339,34,30-40,Male,Married,4,Life Sciences,Master,2,6,13
+340,37,30-40,Female,Married,2,Medical,College,1,2,17
+341,45,40-50,Male,Married,4,Life Sciences,Master,7,4,9
+342,37,30-40,Male,Divorced,3,Medical,Bachelor,10,6,17
+343,39,30-40,Female,Single,4,Technical Degree,Master,2,0,20
+346,29,<30,Male,Single,3,Life Sciences,Bachelor,15,1,6
+347,42,40-50,Female,Single,2,Life Sciences,College,17,3,10
+349,29,<30,Male,Divorced,2,Marketing,College,20,2,10
+350,25,<30,Female,Married,3,Life Sciences,Bachelor,1,0,5
+351,42,40-50,Female,Divorced,3,Medical,Bachelor,2,0,10
+352,40,30-40,Male,Divorced,2,Medical,College,2,0,22
+353,51,50+,Male,Married,3,Life Sciences,Bachelor,1,1,1
+355,31,30-40,Male,Single,2,Medical,College,29,0,6
+359,32,30-40,Male,Married,3,Life Sciences,Bachelor,7,1,5
+361,38,30-40,Male,Married,2,Life Sciences,College,2,3,13
+362,32,30-40,Male,Single,1,Technical Degree,Below College,2,4,9
+363,46,40-50,Female,Married,3,Technical Degree,Bachelor,2,3,28
+364,28,<30,Male,Single,4,Life Sciences,Master,2,2,5
+366,29,<30,Male,Married,3,Medical,Bachelor,2,2,10
+367,31,30-40,Male,Married,3,Medical,Bachelor,23,0,10
+369,25,<30,Male,Divorced,2,Life Sciences,College,5,1,6
+372,45,40-50,Male,Married,2,Medical,College,20,0,21
+373,36,30-40,Male,Married,3,Life Sciences,Bachelor,6,0,16
+374,55,50+,Male,Single,3,Medical,Bachelor,1,0,37
+376,47,40-50,Male,Married,4,Life Sciences,Master,29,1,10
+377,28,<30,Male,Married,3,Medical,Bachelor,9,1,5
+378,37,30-40,Male,Married,4,Medical,Master,6,4,7
+379,21,<30,Male,Single,2,Medical,College,3,1,3
+380,37,30-40,Female,Divorced,4,Medical,Master,1,2,15
+381,35,30-40,Female,Divorced,3,Life Sciences,Bachelor,22,7,10
+382,38,30-40,Female,Divorced,2,Medical,College,7,1,8
+384,26,<30,Female,Divorced,3,Life Sciences,Bachelor,1,1,6
+385,50,40-50,Male,Divorced,1,Life Sciences,Below College,4,3,28
+386,53,50+,Male,Married,4,Medical,Master,3,3,21
+387,42,40-50,Male,Married,1,Life Sciences,Below College,1,1,20
+388,29,<30,Male,Single,2,Life Sciences,College,2,1,10
+389,55,50+,Male,Married,2,Technical Degree,College,20,3,12
+390,26,<30,Male,Married,2,Medical,College,11,1,5
+391,37,30-40,Female,Single,3,Life Sciences,Bachelor,1,1,17
+392,44,40-50,Male,Divorced,3,Life Sciences,Bachelor,24,3,19
+393,38,30-40,Male,Divorced,4,Life Sciences,Master,23,9,10
+394,26,<30,Male,Divorced,4,Medical,Master,16,2,5
+395,28,<30,Female,Single,2,Life Sciences,College,8,1,5
+396,49,40-50,Female,Single,4,Life Sciences,Master,10,9,22
+397,36,30-40,Male,Single,3,Technical Degree,Bachelor,3,4,10
+399,31,30-40,Female,Divorced,3,Marketing,Bachelor,5,1,2
+401,26,<30,Male,Single,4,Marketing,Master,4,1,8
+403,37,30-40,Male,Married,3,Medical,Bachelor,9,1,4
+404,42,40-50,Female,Married,3,Marketing,Bachelor,26,5,23
+405,18,<30,Male,Single,3,Life Sciences,Bachelor,3,1,0
+406,35,30-40,Male,Married,3,Marketing,Bachelor,16,0,12
+407,36,30-40,Male,Married,4,Life Sciences,Master,18,4,4
+408,51,50+,Male,Divorced,3,Medical,Bachelor,2,5,13
+410,41,40-50,Male,Single,4,Life Sciences,Master,2,1,22
+411,18,<30,Female,Single,3,Medical,Bachelor,10,1,0
+412,28,<30,Male,Single,2,Medical,College,16,0,9
+416,31,30-40,Male,Married,3,Technical Degree,Bachelor,7,4,10
+417,39,30-40,Male,Divorced,3,Medical,Bachelor,1,0,19
+419,36,30-40,Female,Married,4,Life Sciences,Master,24,7,11
+420,32,30-40,Male,Married,3,Life Sciences,Bachelor,7,1,13
+421,38,30-40,Female,Married,2,Life Sciences,College,25,3,19
+422,58,50+,Male,Divorced,4,Life Sciences,Master,1,2,12
+423,31,30-40,Male,Married,4,Technical Degree,Master,5,0,6
+424,31,30-40,Male,Married,3,Human Resources,Bachelor,2,3,9
+425,45,40-50,Male,Divorced,3,Life Sciences,Bachelor,7,1,24
+426,31,30-40,Male,Divorced,4,Life Sciences,Master,2,0,3
+428,33,30-40,Female,Married,4,Life Sciences,Master,5,6,12
+429,39,30-40,Male,Married,1,Medical,Below College,10,1,21
+430,43,40-50,Female,Single,4,Life Sciences,Master,10,0,9
+431,49,40-50,Female,Single,2,Technical Degree,College,1,7,25
+433,52,50+,Male,Married,4,Medical,Master,8,2,11
+434,27,<30,Female,Single,3,Life Sciences,Bachelor,5,1,4
+436,32,30-40,Female,Married,2,Technical Degree,College,8,1,13
+437,27,<30,Male,Single,3,Life Sciences,Bachelor,2,1,5
+438,31,30-40,Male,Divorced,3,Marketing,Bachelor,7,4,13
+439,32,30-40,Female,Single,4,Medical,Master,2,7,10
+440,28,<30,Male,Married,4,Medical,Master,2,5,5
+441,30,30-40,Female,Married,2,Medical,College,28,1,11
+442,31,30-40,Female,Married,2,Life Sciences,College,7,1,10
+444,39,30-40,Male,Married,2,Medical,College,7,1,21
+445,39,30-40,Female,Married,2,Medical,College,3,4,12
+446,33,30-40,Male,Single,3,Marketing,Bachelor,10,3,9
+447,47,40-50,Male,Married,5,Life Sciences,Doctor,5,4,21
+448,43,40-50,Female,Divorced,4,Life Sciences,Master,10,1,9
+449,27,<30,Male,Married,1,Marketing,Below College,1,0,6
+450,54,50+,Female,Single,4,Life Sciences,Master,20,3,20
+451,43,40-50,Female,Married,3,Life Sciences,Bachelor,7,8,10
+452,45,40-50,Male,Married,4,Other,Master,8,9,12
+453,40,30-40,Male,Married,2,Medical,College,1,2,6
+454,29,<30,Male,Married,4,Other,Master,8,1,7
+455,29,<30,Male,Single,5,Other,Doctor,9,0,4
+456,30,30-40,Female,Divorced,3,Marketing,Bachelor,5,1,10
+458,27,<30,Female,Married,4,Marketing,Master,8,1,8
+460,37,30-40,Male,Divorced,2,Medical,College,5,7,8
+461,38,30-40,Male,Divorced,2,Life Sciences,College,15,0,12
+462,31,30-40,Female,Single,4,Medical,Master,7,1,11
+463,29,<30,Female,Divorced,1,Marketing,Below College,10,1,7
+464,35,30-40,Male,Single,4,Technical Degree,Master,5,0,17
+465,23,<30,Male,Divorced,1,Life Sciences,Below College,26,1,4
+466,41,40-50,Male,Single,3,Medical,Bachelor,6,6,8
+467,47,40-50,Male,Single,1,Medical,Below College,4,3,5
+468,42,40-50,Female,Single,5,Life Sciences,Doctor,23,2,16
+469,29,<30,Male,Married,3,Life Sciences,Bachelor,2,1,4
+470,42,40-50,Male,Divorced,1,Technical Degree,Below College,2,0,4
+471,32,30-40,Female,Married,3,Medical,Bachelor,2,1,8
+473,48,40-50,Female,Married,1,Medical,Below College,29,3,15
+474,37,30-40,Male,Divorced,3,Medical,Bachelor,6,4,13
+475,30,30-40,Female,Married,2,Technical Degree,College,25,7,4
+476,26,<30,Male,Married,3,Life Sciences,Bachelor,1,1,8
+477,42,40-50,Male,Single,4,Other,Master,2,3,14
+478,21,<30,Female,Single,1,Technical Degree,Below College,1,1,3
+479,36,30-40,Female,Single,5,Medical,Doctor,1,4,7
+481,36,30-40,Male,Married,4,Medical,Master,3,4,16
+482,57,50+,Male,Married,4,Medical,Master,1,2,15
+483,40,30-40,Female,Married,4,Life Sciences,Master,10,3,10
+484,21,<30,Male,Single,2,Medical,College,9,1,3
+485,33,30-40,Female,Single,3,Marketing,Bachelor,5,1,1
+486,37,30-40,Female,Married,3,Medical,Bachelor,10,6,17
+487,46,40-50,Female,Married,4,Medical,Master,7,2,7
+488,41,40-50,Male,Single,3,Marketing,Bachelor,4,1,8
+491,50,40-50,Male,Single,3,Technical Degree,Bachelor,10,6,20
+492,40,30-40,Male,Married,2,Marketing,College,22,2,8
+493,31,30-40,Male,Single,4,Life Sciences,Master,9,0,3
+494,21,<30,Female,Single,3,Life Sciences,Bachelor,12,1,1
+495,29,<30,Male,Single,3,Life Sciences,Bachelor,23,9,6
+496,35,30-40,Male,Single,4,Life Sciences,Master,9,9,10
+497,27,<30,Male,Divorced,2,Medical,College,1,1,5
+498,28,<30,Male,Single,4,Life Sciences,Master,9,1,7
+499,49,40-50,Male,Single,3,Other,Bachelor,7,8,26
+500,51,50+,Female,Married,2,Life Sciences,College,14,4,18
+501,36,30-40,Female,Married,3,Life Sciences,Bachelor,2,4,6
+502,34,30-40,Male,Single,3,Marketing,Bachelor,19,8,9
+505,55,50+,Female,Single,3,Life Sciences,Bachelor,2,2,30
+507,24,<30,Female,Divorced,4,Marketing,Master,10,1,5
+508,30,30-40,Male,Married,1,Technical Degree,Below College,2,1,1
+510,26,<30,Male,Single,1,Technical Degree,Below College,3,0,7
+511,22,<30,Female,Married,3,Medical,Bachelor,11,1,2
+513,36,30-40,Male,Married,2,Medical,College,2,1,10
+514,30,30-40,Male,Single,3,Technical Degree,Bachelor,4,9,3
+515,37,30-40,Female,Divorced,3,Life Sciences,Bachelor,14,1,18
+516,40,30-40,Female,Divorced,2,Marketing,College,2,7,8
+517,42,40-50,Female,Divorced,4,Life Sciences,Master,1,3,8
+518,37,30-40,Male,Single,4,Life Sciences,Master,10,2,18
+520,43,40-50,Male,Divorced,3,Life Sciences,Bachelor,12,1,25
+521,40,30-40,Female,Married,3,Medical,Bachelor,2,6,20
+522,54,50+,Male,Married,2,Medical,College,5,4,24
+523,34,30-40,Female,Married,4,Marketing,Master,4,9,6
+524,31,30-40,Female,Married,2,Medical,College,7,1,13
+525,43,40-50,Male,Married,3,Medical,Bachelor,21,7,8
+526,43,40-50,Female,Divorced,4,Other,Master,8,4,8
+527,25,<30,Female,Single,2,Life Sciences,College,4,1,5
+529,37,30-40,Female,Married,5,Medical,Doctor,25,3,15
+530,31,30-40,Male,Married,2,Life Sciences,College,1,1,4
+531,39,30-40,Male,Divorced,1,Life Sciences,Below College,1,1,21
+532,56,50+,Female,Married,3,Life Sciences,Bachelor,6,9,36
+533,30,30-40,Female,Single,3,Technical Degree,Bachelor,12,0,6
+534,41,40-50,Male,Married,3,Marketing,Bachelor,1,1,10
+536,28,<30,Male,Divorced,2,Medical,College,17,1,10
+538,25,<30,Male,Married,3,Medical,Bachelor,3,5,6
+543,52,50+,Male,Married,3,Medical,Bachelor,3,2,28
+544,45,40-50,Male,Married,2,Life Sciences,College,10,3,8
+546,52,50+,Female,Married,2,Life Sciences,College,4,2,31
+547,42,40-50,Female,Divorced,2,Life Sciences,College,29,2,19
+548,30,30-40,Female,Single,3,Life Sciences,Bachelor,2,2,11
+549,60,50+,Female,Married,3,Life Sciences,Bachelor,7,5,33
+550,46,40-50,Female,Divorced,3,Medical,Bachelor,18,2,19
+551,42,40-50,Female,Married,4,Technical Degree,Master,28,0,7
+554,24,<30,Female,Single,1,Technical Degree,Below College,1,1,6
+555,34,30-40,Female,Divorced,2,Marketing,College,6,0,3
+556,38,30-40,Male,Married,2,Life Sciences,College,2,1,1
+558,40,30-40,Female,Married,4,Life Sciences,Master,2,0,21
+560,26,<30,Female,Divorced,3,Life Sciences,Bachelor,23,1,3
+562,30,30-40,Male,Married,3,Life Sciences,Bachelor,3,4,9
+564,29,<30,Male,Married,4,Medical,Master,3,1,10
+565,29,<30,Female,Married,5,Technical Degree,Doctor,25,5,6
+566,19,<30,Male,Single,2,Technical Degree,College,2,1,1
+567,30,30-40,Female,Married,4,Other,Master,22,0,10
+568,57,50+,Male,Divorced,3,Marketing,Bachelor,29,3,32
+569,50,40-50,Male,Married,4,Life Sciences,Master,29,0,28
+571,30,30-40,Female,Single,3,Medical,Bachelor,2,0,12
+573,60,50+,Female,Married,3,Marketing,Bachelor,28,4,22
+574,47,40-50,Female,Divorced,2,Medical,College,2,5,20
+575,46,40-50,Male,Married,3,Life Sciences,Bachelor,2,6,26
+577,35,30-40,Male,Single,3,Life Sciences,Bachelor,22,0,6
+578,54,50+,Female,Single,4,Life Sciences,Master,8,7,19
+579,34,30-40,Male,Divorced,4,Life Sciences,Master,2,3,14
+580,46,40-50,Female,Married,3,Marketing,Bachelor,10,2,15
+581,31,30-40,Male,Divorced,1,Life Sciences,Below College,9,1,13
+582,33,30-40,Male,Married,1,Medical,Below College,15,7,15
+584,33,30-40,Male,Divorced,1,Medical,Below College,10,7,8
+585,30,30-40,Male,Single,1,Marketing,Below College,7,0,4
+586,35,30-40,Male,Married,3,Life Sciences,Bachelor,16,4,10
+587,31,30-40,Male,Married,3,Life Sciences,Bachelor,20,3,12
+590,34,30-40,Female,Divorced,3,Human Resources,Bachelor,23,9,11
+591,42,40-50,Male,Married,2,Other,College,5,4,8
+592,36,30-40,Male,Single,4,Medical,Master,10,1,10
+593,22,<30,Male,Single,1,Technical Degree,Below College,4,5,4
+595,48,40-50,Female,Married,5,Marketing,Doctor,2,2,14
+597,55,50+,Female,Single,5,Life Sciences,Doctor,18,3,37
+599,41,40-50,Male,Single,2,Life Sciences,College,10,7,16
+600,35,30-40,Male,Married,3,Marketing,Bachelor,1,9,15
+601,40,30-40,Female,Single,3,Life Sciences,Bachelor,6,7,22
+602,39,30-40,Female,Married,1,Life Sciences,Below College,8,1,8
+604,31,30-40,Male,Single,1,Life Sciences,Below College,2,4,10
+605,42,40-50,Male,Married,3,Medical,Bachelor,24,1,10
+606,45,40-50,Male,Married,3,Other,Bachelor,2,0,9
+608,26,<30,Female,Divorced,4,Life Sciences,Master,17,0,8
+611,29,<30,Male,Divorced,3,Technical Degree,Bachelor,19,4,8
+612,33,30-40,Female,Divorced,5,Medical,Doctor,1,4,10
+613,31,30-40,Male,Divorced,3,Life Sciences,Bachelor,7,9,10
+614,18,<30,Male,Single,3,Marketing,Bachelor,5,1,0
+615,40,30-40,Male,Divorced,3,Other,Bachelor,28,3,20
+616,41,40-50,Female,Single,4,Other,Master,2,2,10
+618,26,<30,Male,Divorced,2,Medical,College,29,5,8
+620,35,30-40,Female,Single,3,Medical,Bachelor,1,1,5
+621,34,30-40,Male,Single,4,Life Sciences,Master,21,1,10
+622,26,<30,Male,Single,3,Technical Degree,Bachelor,24,1,1
+623,37,30-40,Female,Single,3,Technical Degree,Bachelor,1,4,12
+624,46,40-50,Female,Married,1,Medical,Below College,18,5,28
+625,41,40-50,Female,Married,5,Life Sciences,Doctor,2,7,22
+626,37,30-40,Male,Divorced,4,Medical,Master,9,1,9
+630,52,50+,Male,Divorced,2,Technical Degree,College,6,3,18
+631,32,30-40,Male,Married,4,Other,Master,11,8,6
+632,24,<30,Male,Married,3,Medical,Bachelor,24,0,3
+634,38,30-40,Female,Married,3,Medical,Bachelor,10,3,18
+635,37,30-40,Female,Married,4,Life Sciences,Master,1,6,8
+638,49,40-50,Male,Divorced,4,Life Sciences,Master,18,1,31
+639,24,<30,Male,Married,3,Medical,Bachelor,23,1,6
+641,26,<30,Male,Married,2,Marketing,College,28,1,6
+643,24,<30,Male,Married,2,Other,College,17,1,1
+644,50,40-50,Male,Married,3,Medical,Bachelor,3,1,32
+645,25,<30,Male,Married,1,Medical,Below College,13,1,7
+647,24,<30,Female,Married,3,Life Sciences,Bachelor,7,1,6
+648,30,30-40,Male,Married,4,Life Sciences,Master,12,1,1
+649,34,30-40,Male,Married,2,Life Sciences,College,1,1,6
+650,31,30-40,Male,Divorced,4,Medical,Master,13,2,9
+652,35,30-40,Male,Single,2,Other,College,25,4,9
+653,31,30-40,Male,Divorced,4,Medical,Master,6,4,13
+655,27,<30,Female,Divorced,4,Medical,Master,6,0,6
+656,37,30-40,Male,Married,3,Marketing,Bachelor,2,4,17
+657,20,<30,Female,Single,3,Life Sciences,Bachelor,1,1,1
+659,42,40-50,Female,Married,4,Life Sciences,Master,2,1,10
+661,43,40-50,Male,Divorced,4,Other,Master,6,4,21
+662,38,30-40,Female,Single,1,Life Sciences,Below College,1,3,8
+663,43,40-50,Male,Divorced,5,Medical,Doctor,9,3,10
+664,48,40-50,Female,Married,4,Life Sciences,Master,1,7,21
+665,44,40-50,Female,Single,4,Life Sciences,Master,1,4,10
+666,34,30-40,Female,Divorced,3,Technical Degree,Bachelor,14,1,8
+667,27,<30,Male,Divorced,1,Marketing,Below College,2,0,5
+669,21,<30,Male,Single,1,Technical Degree,Below College,22,1,3
+671,44,40-50,Male,Married,4,Other,Master,3,4,26
+675,22,<30,Male,Married,1,Medical,Below College,6,0,3
+677,33,30-40,Male,Divorced,4,Marketing,Master,8,0,6
+679,32,30-40,Female,Married,4,Life Sciences,Master,9,1,6
+680,30,30-40,Female,Divorced,3,Medical,Bachelor,3,1,1
+682,53,50+,Female,Single,1,Medical,Below College,1,7,18
+683,34,30-40,Male,Married,5,Life Sciences,Doctor,1,1,10
+684,45,40-50,Female,Married,4,Life Sciences,Master,26,2,5
+686,26,<30,Female,Married,3,Life Sciences,Bachelor,6,1,3
+689,37,30-40,Male,Married,3,Other,Bachelor,3,1,10
+690,29,<30,Female,Married,2,Medical,College,3,1,6
+691,35,30-40,Male,Single,4,Life Sciences,Master,6,1,17
+692,33,30-40,Male,Divorced,3,Life Sciences,Bachelor,6,3,15
+698,54,50+,Male,Married,4,Medical,Master,19,2,16
+699,36,30-40,Male,Divorced,2,Medical,College,9,2,13
+700,27,<30,Male,Single,4,Medical,Master,3,0,5
+701,20,<30,Male,Single,1,Medical,Below College,10,1,1
+702,33,30-40,Male,Single,3,Life Sciences,Bachelor,3,1,10
+704,35,30-40,Male,Married,3,Life Sciences,Bachelor,3,1,1
+705,23,<30,Male,Married,3,Medical,Bachelor,4,2,5
+707,25,<30,Male,Married,3,Life Sciences,Bachelor,8,0,4
+709,38,30-40,Female,Single,4,Marketing,Master,7,0,8
+710,29,<30,Male,Divorced,4,Life Sciences,Master,1,1,10
+712,48,40-50,Male,Married,1,Marketing,Below College,2,3,12
+714,27,<30,Female,Divorced,1,Medical,Below College,3,1,6
+715,37,30-40,Male,Single,2,Life Sciences,College,10,3,4
+716,50,40-50,Male,Married,1,Medical,Below College,28,1,20
+717,34,30-40,Female,Single,3,Medical,Bachelor,9,1,9
+720,24,<30,Female,Single,2,Life Sciences,College,3,9,4
+721,39,30-40,Female,Single,4,Technical Degree,Master,2,1,20
+722,32,30-40,Male,Single,3,Marketing,Bachelor,10,1,10
+723,50,40-50,Male,Married,2,Technical Degree,College,8,3,18
+724,38,30-40,Female,Single,4,Life Sciences,Master,1,0,10
+725,27,<30,Female,Married,2,Life Sciences,College,1,1,9
+727,32,30-40,Female,Single,2,Life Sciences,College,3,3,10
+728,47,40-50,Male,Single,4,Marketing,Master,14,2,20
+729,40,30-40,Male,Married,4,Life Sciences,Master,5,5,20
+730,53,50+,Male,Married,3,Life Sciences,Bachelor,7,3,32
+731,41,40-50,Male,Divorced,4,Human Resources,Master,10,3,23
+732,60,50+,Male,Single,4,Marketing,Master,16,8,10
+733,27,<30,Male,Divorced,2,Life Sciences,College,10,1,9
+734,41,40-50,Male,Married,3,Human Resources,Bachelor,1,1,22
+738,50,40-50,Male,Married,4,Marketing,Master,8,7,4
+741,28,<30,Female,Single,2,Life Sciences,College,1,7,10
+742,36,30-40,Female,Married,3,Life Sciences,Bachelor,8,9,10
+743,38,30-40,Female,Single,3,Life Sciences,Bachelor,1,4,10
+744,44,40-50,Male,Single,3,Medical,Bachelor,24,2,9
+746,47,40-50,Female,Divorced,3,Medical,Bachelor,3,9,28
+747,30,30-40,Male,Divorced,5,Marketing,Doctor,27,7,10
+749,29,<30,Male,Single,3,Life Sciences,Bachelor,10,1,1
+752,42,40-50,Male,Divorced,3,Medical,Bachelor,19,6,7
+754,43,40-50,Male,Married,3,Life Sciences,Bachelor,15,3,7
+757,34,30-40,Female,Single,2,Medical,College,8,3,10
+758,23,<30,Male,Married,1,Medical,Below College,9,1,5
+760,39,30-40,Female,Married,3,Human Resources,Bachelor,3,9,12
+762,56,50+,Male,Married,3,Medical,Bachelor,9,7,30
+763,40,30-40,Female,Single,1,Medical,Below College,2,0,5
+764,27,<30,Female,Single,3,Medical,Bachelor,7,8,9
+766,29,<30,Male,Divorced,3,Marketing,Bachelor,10,1,2
+769,53,50+,Male,Single,3,Life Sciences,Bachelor,6,2,19
+771,35,30-40,Female,Divorced,4,Life Sciences,Master,2,2,16
+772,32,30-40,Male,Married,4,Life Sciences,Master,24,1,10
+773,38,30-40,Male,Married,5,Medical,Doctor,2,6,6
+775,34,30-40,Female,Divorced,5,Life Sciences,Doctor,8,3,7
+776,52,50+,Male,Married,4,Marketing,Master,3,1,34
+780,33,30-40,Male,Single,4,Other,Master,1,1,10
+781,25,<30,Female,Single,1,Medical,Below College,26,1,6
+783,45,40-50,Male,Single,2,Technical Degree,College,2,0,9
+784,23,<30,Male,Single,1,Medical,Below College,10,1,2
+785,47,40-50,Female,Single,2,Life Sciences,College,27,4,8
+786,34,30-40,Male,Single,3,Other,Bachelor,2,1,6
+787,55,50+,Male,Married,3,Medical,Bachelor,2,5,24
+789,36,30-40,Male,Single,4,Life Sciences,Master,8,1,10
+791,52,50+,Male,Married,4,Medical,Master,19,0,5
+792,26,<30,Female,Divorced,2,Life Sciences,College,1,3,5
+793,29,<30,Female,Married,3,Medical,Bachelor,27,4,11
+796,26,<30,Male,Single,3,Technical Degree,Bachelor,8,6,6
+797,34,30-40,Female,Single,4,Life Sciences,Master,1,2,10
+799,54,50+,Female,Divorced,4,Medical,Master,19,9,9
+800,27,<30,Male,Married,1,Marketing,Below College,8,0,5
+802,37,30-40,Female,Divorced,1,Life Sciences,Below College,10,0,6
+803,38,30-40,Female,Single,4,Life Sciences,Master,2,6,17
+804,34,30-40,Female,Single,4,Medical,Master,2,1,6
+805,35,30-40,Female,Married,4,Life Sciences,Master,8,1,3
+806,30,30-40,Male,Married,3,Life Sciences,Bachelor,1,3,7
+807,40,30-40,Female,Married,2,Medical,College,2,1,8
+808,34,30-40,Female,Married,2,Life Sciences,College,8,5,6
+809,42,40-50,Male,Divorced,3,Life Sciences,Bachelor,8,1,24
+811,23,<30,Male,Married,3,Life Sciences,Bachelor,6,1,1
+812,24,<30,Male,Divorced,3,Life Sciences,Bachelor,9,1,1
+813,52,50+,Female,Married,4,Life Sciences,Master,11,8,9
+815,50,40-50,Male,Married,3,Medical,Bachelor,2,5,30
+816,29,<30,Female,Married,2,Life Sciences,College,1,1,1
+817,33,30-40,Male,Married,3,Medical,Bachelor,7,0,14
+819,33,30-40,Female,Single,3,Marketing,Bachelor,16,5,6
+820,47,40-50,Female,Married,2,Other,College,2,1,26
+823,36,30-40,Female,Married,3,Other,Bachelor,1,0,10
+824,29,<30,Male,Married,2,Life Sciences,College,23,1,10
+825,58,50+,Male,Single,4,Life Sciences,Master,2,7,40
+826,35,30-40,Female,Single,4,Life Sciences,Master,1,3,7
+827,42,40-50,Female,Married,2,Life Sciences,College,1,9,8
+828,28,<30,Male,Single,4,Medical,Master,2,6,5
+829,36,30-40,Male,Married,3,Human Resources,Bachelor,13,4,8
+830,32,30-40,Female,Married,3,Life Sciences,Bachelor,4,1,14
+832,40,30-40,Male,Single,4,Medical,Master,16,6,10
+833,30,30-40,Female,Single,3,Medical,Bachelor,2,5,12
+834,45,40-50,Female,Single,3,Life Sciences,Bachelor,2,1,1
+836,42,40-50,Male,Married,3,Life Sciences,Bachelor,29,1,10
+837,38,30-40,Male,Divorced,3,Life Sciences,Bachelor,12,2,13
+838,34,30-40,Female,Single,4,Life Sciences,Master,16,1,6
+840,49,40-50,Female,Married,3,Marketing,Bachelor,11,1,9
+842,55,50+,Male,Single,1,Medical,Below College,2,4,12
+843,43,40-50,Male,Married,2,Life Sciences,College,14,6,22
+844,27,<30,Male,Divorced,1,Technical Degree,Below College,5,1,9
+845,35,30-40,Male,Single,3,Other,Bachelor,7,3,17
+846,28,<30,Female,Married,4,Marketing,Master,2,1,8
+847,34,30-40,Male,Married,2,Human Resources,College,3,0,4
+848,26,<30,Female,Married,2,Medical,College,5,1,8
+850,27,<30,Male,Married,3,Medical,Bachelor,3,1,0
+851,51,50+,Female,Married,4,Marketing,Master,26,2,29
+852,44,40-50,Male,Single,3,Medical,Bachelor,4,9,10
+854,25,<30,Male,Single,1,Medical,Below College,2,7,6
+855,33,30-40,Male,Divorced,3,Medical,Bachelor,1,1,9
+856,35,30-40,Female,Single,1,Medical,Below College,27,1,6
+857,36,30-40,Male,Married,2,Life Sciences,College,1,1,18
+859,32,30-40,Male,Divorced,4,Life Sciences,Master,13,2,8
+861,30,30-40,Male,Divorced,4,Life Sciences,Master,5,9,10
+862,53,50+,Female,Married,2,Marketing,College,7,7,35
+864,45,40-50,Male,Divorced,3,Marketing,Bachelor,9,4,18
+865,32,30-40,Female,Married,2,Medical,College,8,5,9
+867,52,50+,Female,Married,4,Medical,Master,25,3,31
+868,37,30-40,Male,Divorced,4,Marketing,Master,16,4,9
+869,28,<30,Male,Divorced,2,Medical,College,8,1,6
+872,22,<30,Male,Married,2,Life Sciences,College,1,6,4
+874,44,40-50,Male,Married,4,Life Sciences,Master,8,2,10
+875,42,40-50,Male,Single,1,Medical,Below College,2,5,8
+878,36,30-40,Male,Married,3,Life Sciences,Bachelor,8,0,6
+879,25,<30,Male,Married,1,Other,Below College,3,1,5
+880,35,30-40,Female,Married,3,Life Sciences,Bachelor,9,1,17
+881,35,30-40,Female,Divorced,4,Life Sciences,Master,25,1,10
+882,32,30-40,Male,Divorced,3,Life Sciences,Bachelor,1,0,4
+885,25,<30,Male,Married,1,Marketing,Below College,4,1,5
+887,49,40-50,Female,Married,3,Technical Degree,Bachelor,1,2,7
+888,24,<30,Male,Married,1,Life Sciences,Below College,4,0,6
+889,32,30-40,Male,Married,2,Life Sciences,College,5,1,10
+893,38,30-40,Male,Married,3,Marketing,Bachelor,9,0,3
+894,42,40-50,Female,Married,3,Life Sciences,Bachelor,3,2,17
+895,31,30-40,Male,Married,4,Life Sciences,Master,11,3,8
+896,29,<30,Female,Divorced,3,Medical,Bachelor,1,6,5
+897,53,50+,Male,Married,3,Marketing,Bachelor,8,5,28
+899,35,30-40,Male,Married,3,Technical Degree,Bachelor,25,3,16
+900,37,30-40,Female,Married,2,Medical,College,21,5,10
+901,53,50+,Female,Single,4,Life Sciences,Master,23,6,33
+902,43,40-50,Female,Married,3,Life Sciences,Bachelor,1,4,12
+903,47,40-50,Female,Married,2,Marketing,College,2,0,8
+904,37,30-40,Male,Single,2,Medical,College,19,1,10
+905,50,40-50,Male,Divorced,4,Life Sciences,Master,2,1,31
+909,39,30-40,Female,Married,3,Life Sciences,Bachelor,2,8,13
+910,33,30-40,Male,Divorced,2,Human Resources,College,3,3,7
+911,32,30-40,Male,Single,4,Life Sciences,Master,25,1,1
+912,29,<30,Female,Divorced,1,Medical,Below College,7,6,8
+913,44,40-50,Male,Married,2,Life Sciences,College,9,1,8
+916,28,<30,Male,Single,4,Medical,Master,5,1,4
+918,58,50+,Male,Divorced,1,Life Sciences,Below College,2,9,3
+920,43,40-50,Female,Divorced,3,Life Sciences,Bachelor,8,4,4
+922,20,<30,Female,Single,3,Medical,Bachelor,2,1,2
+923,21,<30,Female,Single,1,Other,Below College,18,1,1
+924,36,30-40,Male,Married,1,Life Sciences,Below College,14,0,17
+925,47,40-50,Female,Single,4,Life Sciences,Master,2,1,3
+926,22,<30,Female,Married,1,Life Sciences,Below College,3,0,4
+927,41,40-50,Female,Divorced,4,Life Sciences,Master,2,4,10
+930,28,<30,Female,Divorced,3,Medical,Bachelor,9,5,6
+932,39,30-40,Male,Married,3,Medical,Bachelor,6,7,8
+933,27,<30,Female,Single,3,Life Sciences,Bachelor,4,1,1
+934,34,30-40,Male,Divorced,3,Life Sciences,Bachelor,10,1,1
+936,42,40-50,Female,Single,2,Medical,College,14,7,10
+939,33,30-40,Male,Single,4,Other,Master,1,3,6
+940,58,50+,Female,Divorced,3,Technical Degree,Bachelor,5,2,24
+941,31,30-40,Male,Married,4,Life Sciences,Master,7,3,13
+942,35,30-40,Female,Married,1,Life Sciences,Below College,21,1,10
+944,49,40-50,Female,Married,2,Other,College,8,4,29
+945,48,40-50,Male,Married,4,Medical,Master,20,4,13
+947,31,30-40,Female,Married,2,Marketing,College,20,1,9
+949,36,30-40,Male,Single,4,Other,Master,7,2,8
+950,38,30-40,Female,Married,3,Technical Degree,Bachelor,1,1,15
+951,32,30-40,Female,Married,3,Life Sciences,Bachelor,1,6,5
+952,25,<30,Male,Married,2,Marketing,College,19,1,1
+954,40,30-40,Male,Divorced,4,Marketing,Master,10,2,11
+956,26,<30,Male,Single,3,Medical,Bachelor,1,1,7
+957,41,40-50,Male,Single,3,Medical,Bachelor,6,2,20
+958,36,30-40,Male,Single,4,Medical,Master,2,4,16
+959,19,<30,Male,Single,3,Other,Bachelor,21,1,1
+960,20,<30,Male,Single,3,Technical Degree,Bachelor,4,1,1
+961,31,30-40,Female,Married,3,Medical,Bachelor,12,0,10
+964,40,30-40,Male,Divorced,4,Medical,Master,9,8,3
+966,32,30-40,Female,Married,4,Medical,Master,3,1,8
+967,36,30-40,Male,Married,1,Life Sciences,Below College,3,1,16
+969,33,30-40,Female,Single,3,Life Sciences,Bachelor,1,0,6
+970,37,30-40,Male,Married,4,Life Sciences,Master,1,5,17
+972,45,40-50,Male,Married,2,Life Sciences,College,4,1,9
+974,29,<30,Female,Married,3,Technical Degree,Bachelor,20,1,3
+975,35,30-40,Female,Married,3,Medical,Bachelor,18,1,5
+976,52,50+,Male,Married,2,Life Sciences,College,1,2,26
+977,58,50+,Male,Single,3,Technical Degree,Bachelor,2,4,7
+981,53,50+,Male,Divorced,2,Medical,College,2,6,22
+982,30,30-40,Male,Divorced,2,Other,College,8,5,10
+983,38,30-40,Female,Single,3,Technical Degree,Bachelor,10,1,6
+984,35,30-40,Male,Divorced,4,Life Sciences,Master,3,6,12
+985,39,30-40,Male,Single,5,Life Sciences,Doctor,2,0,9
+986,40,30-40,Female,Single,3,Life Sciences,Bachelor,24,4,22
+987,47,40-50,Male,Divorced,4,Medical,Master,16,1,20
+990,36,30-40,Male,Divorced,4,Technical Degree,Master,8,4,12
+991,31,30-40,Male,Single,2,Medical,College,9,0,4
+992,33,30-40,Male,Single,3,Life Sciences,Bachelor,17,1,10
+994,29,<30,Female,Single,3,Life Sciences,Bachelor,10,6,3
+995,33,30-40,Female,Single,1,Life Sciences,Below College,13,3,5
+996,45,40-50,Female,Divorced,4,Medical,Master,1,3,8
+997,50,40-50,Male,Divorced,2,Medical,College,1,9,32
+998,33,30-40,Female,Married,4,Other,Master,1,1,6
+999,41,40-50,Male,Divorced,3,Medical,Bachelor,9,2,21
+1001,27,<30,Female,Married,4,Technical Degree,Master,16,9,4
+1002,45,40-50,Male,Married,2,Life Sciences,College,23,1,9
+1003,47,40-50,Female,Single,2,Life Sciences,College,4,1,9
+1004,30,30-40,Female,Married,3,Life Sciences,Bachelor,22,4,7
+1005,50,40-50,Male,Married,3,Life Sciences,Bachelor,24,3,22
+1006,38,30-40,Male,Married,1,Medical,Below College,10,0,3
+1007,46,40-50,Male,Divorced,2,Medical,College,7,6,13
+1009,24,<30,Female,Divorced,1,Medical,Below College,17,1,5
+1010,35,30-40,Male,Divorced,4,Other,Master,14,1,5
+1011,31,30-40,Female,Married,1,Life Sciences,Below College,1,1,4
+1012,18,<30,Male,Single,2,Life Sciences,College,5,1,0
+1013,54,50+,Female,Married,3,Technical Degree,Bachelor,17,8,22
+1014,35,30-40,Female,Divorced,4,Medical,Master,25,1,16
+1015,30,30-40,Female,Married,2,Life Sciences,College,8,0,9
+1016,20,<30,Female,Single,3,Medical,Bachelor,11,1,1
+1017,30,30-40,Female,Single,3,Medical,Bachelor,5,0,4
+1018,26,<30,Male,Married,2,Medical,College,2,1,8
+1019,22,<30,Male,Married,1,Life Sciences,Below College,8,1,4
+1022,48,40-50,Male,Single,3,Life Sciences,Bachelor,6,2,19
+1024,48,40-50,Male,Single,4,Life Sciences,Master,4,7,27
+1025,41,40-50,Female,Single,2,Medical,College,7,6,8
+1026,39,30-40,Female,Married,1,Life Sciences,Below College,1,1,21
+1027,27,<30,Female,Married,4,Life Sciences,Master,2,0,4
+1028,35,30-40,Male,Divorced,3,Other,Bachelor,10,1,3
+1029,42,40-50,Male,Married,2,Marketing,College,5,6,21
+1030,50,40-50,Male,Married,3,Life Sciences,Bachelor,9,4,8
+1032,59,50+,Female,Single,3,Life Sciences,Bachelor,2,3,30
+1033,37,30-40,Female,Married,2,Medical,College,11,5,15
+1034,55,50+,Male,Married,4,Medical,Master,18,3,17
+1035,41,40-50,Female,Divorced,1,Life Sciences,Below College,7,1,21
+1036,38,30-40,Male,Single,4,Life Sciences,Master,3,8,19
+1037,26,<30,Male,Single,2,Medical,College,29,8,7
+1038,52,50+,Female,Married,1,Marketing,Below College,2,1,33
+1039,44,40-50,Female,Married,3,Medical,Bachelor,28,3,23
+1040,50,40-50,Female,Married,3,Life Sciences,Bachelor,1,0,19
+1042,36,30-40,Female,Single,4,Life Sciences,Master,16,1,18
+1043,39,30-40,Female,Single,3,Medical,Bachelor,22,1,21
+1044,33,30-40,Female,Single,1,Life Sciences,Below College,8,0,3
+1045,45,40-50,Female,Married,2,Life Sciences,College,11,3,26
+1046,32,30-40,Female,Single,4,Medical,Master,29,9,10
+1047,34,30-40,Male,Divorced,4,Marketing,Master,1,0,16
+1048,59,50+,Male,Married,2,Technical Degree,College,1,3,14
+1049,45,40-50,Male,Single,4,Medical,Master,24,1,6
+1050,53,50+,Female,Married,3,Marketing,Bachelor,2,2,30
+1052,36,30-40,Male,Divorced,3,Other,Bachelor,15,7,9
+1053,26,<30,Male,Married,3,Life Sciences,Bachelor,2,6,6
+1055,34,30-40,Female,Married,4,Life Sciences,Master,10,1,1
+1056,28,<30,Male,Married,1,Medical,Below College,10,1,1
+1060,38,30-40,Male,Married,4,Other,Master,3,3,8
+1061,50,40-50,Male,Married,4,Medical,Master,2,2,29
+1062,37,30-40,Female,Single,3,Other,Bachelor,3,3,8
+1066,40,30-40,Male,Married,3,Marketing,Bachelor,26,1,8
+1068,26,<30,Female,Divorced,1,Medical,Below College,1,1,5
+1069,46,40-50,Male,Divorced,4,Medical,Master,1,9,23
+1070,54,50+,Female,Married,4,Life Sciences,Master,2,6,13
+1071,56,50+,Female,Married,3,Medical,Bachelor,9,2,18
+1073,36,30-40,Female,Single,5,Medical,Doctor,12,0,15
+1074,55,50+,Male,Single,1,Medical,Below College,2,7,31
+1076,43,40-50,Male,Divorced,3,Medical,Bachelor,25,5,18
+1077,20,<30,Female,Single,3,Marketing,Bachelor,9,1,2
+1079,21,<30,Female,Single,3,Life Sciences,Bachelor,10,1,1
+1080,46,40-50,Female,Divorced,4,Life Sciences,Master,8,8,19
+1081,51,50+,Male,Married,4,Life Sciences,Master,4,9,18
+1082,28,<30,Male,Single,2,Technical Degree,College,24,1,10
+1083,26,<30,Male,Married,2,Medical,College,1,1,6
+1084,30,30-40,Male,Married,3,Other,Bachelor,20,0,7
+1085,41,40-50,Female,Married,2,Technical Degree,College,7,1,10
+1088,38,30-40,Female,Married,1,Life Sciences,Below College,17,0,20
+1092,40,30-40,Male,Married,4,Technical Degree,Master,20,4,14
+1094,27,<30,Male,Married,5,Life Sciences,Doctor,8,1,3
+1096,55,50+,Male,Married,1,Life Sciences,Below College,2,3,23
+1097,28,<30,Female,Single,3,Other,Bachelor,10,3,10
+1098,44,40-50,Male,Married,2,Medical,College,1,9,24
+1099,33,30-40,Male,Divorced,3,Life Sciences,Bachelor,5,4,9
+1100,35,30-40,Male,Single,3,Technical Degree,Bachelor,4,0,9
+1101,33,30-40,Female,Single,4,Medical,Master,29,1,14
+1102,28,<30,Male,Divorced,2,Life Sciences,College,15,1,4
+1103,34,30-40,Male,Single,1,Life Sciences,Below College,3,0,7
+1105,37,30-40,Female,Divorced,4,Life Sciences,Master,10,2,8
+1106,25,<30,Male,Married,1,Technical Degree,Below College,4,1,7
+1107,26,<30,Male,Divorced,3,Medical,Bachelor,21,1,1
+1108,33,30-40,Male,Single,3,Medical,Bachelor,25,4,5
+1109,42,40-50,Male,Married,2,Medical,College,2,0,23
+1111,28,<30,Male,Divorced,3,Medical,Bachelor,1,1,1
+1113,50,40-50,Male,Single,4,Other,Master,1,3,5
+1114,33,30-40,Female,Married,3,Life Sciences,Bachelor,7,0,4
+1115,34,30-40,Male,Married,4,Life Sciences,Master,3,3,6
+1116,48,40-50,Male,Single,4,Medical,Master,1,2,27
+1117,45,40-50,Female,Married,4,Life Sciences,Master,9,1,15
+1118,52,50+,Male,Single,4,Life Sciences,Master,7,7,18
+1119,38,30-40,Male,Divorced,4,Marketing,Master,10,0,9
+1120,29,<30,Female,Divorced,4,Life Sciences,Master,28,4,11
+1121,28,<30,Female,Divorced,3,Medical,Bachelor,3,0,10
+1124,46,40-50,Male,Married,1,Marketing,Below College,3,3,23
+1125,38,30-40,Male,Single,2,Marketing,College,2,7,10
+1126,43,40-50,Female,Married,3,Life Sciences,Bachelor,27,8,18
+1127,39,30-40,Male,Divorced,3,Life Sciences,Bachelor,2,7,21
+1128,40,30-40,Male,Single,3,Medical,Bachelor,14,1,21
+1131,21,<30,Female,Single,1,Technical Degree,Below College,1,1,2
+1132,39,30-40,Male,Single,3,Life Sciences,Bachelor,9,9,9
+1133,36,30-40,Male,Single,4,Life Sciences,Master,18,2,18
+1135,31,30-40,Male,Married,3,Life Sciences,Bachelor,20,0,3
+1136,28,<30,Male,Married,1,Life Sciences,Below College,2,0,6
+1137,35,30-40,Male,Divorced,2,Marketing,College,11,1,5
+1138,49,40-50,Male,Married,4,Technical Degree,Master,8,6,22
+1140,34,30-40,Male,Single,2,Life Sciences,College,2,2,5
+1143,29,<30,Female,Divorced,3,Life Sciences,Bachelor,10,0,8
+1148,42,40-50,Male,Single,3,Medical,Bachelor,29,4,16
+1150,29,<30,Male,Married,1,Medical,Below College,8,1,10
+1152,38,30-40,Male,Married,3,Human Resources,Bachelor,1,1,7
+1154,28,<30,Male,Divorced,3,Life Sciences,Bachelor,6,1,3
+1156,18,<30,Male,Single,1,Medical,Below College,8,1,0
+1157,33,30-40,Female,Single,4,Marketing,Master,9,0,6
+1158,41,40-50,Male,Married,4,Life Sciences,Master,12,3,6
+1160,31,30-40,Male,Married,3,Medical,Bachelor,15,1,2
+1161,37,30-40,Female,Divorced,2,Medical,College,25,7,9
+1162,27,<30,Male,Married,3,Life Sciences,Bachelor,6,1,4
+1163,34,30-40,Female,Married,1,Life Sciences,Below College,9,1,6
+1164,35,30-40,Male,Single,4,Technical Degree,Master,8,1,6
+1165,29,<30,Female,Married,1,Life Sciences,Below College,23,1,11
+1166,40,30-40,Female,Single,4,Medical,Master,9,9,20
+1167,42,40-50,Male,Single,3,Life Sciences,Bachelor,12,0,22
+1171,42,40-50,Male,Single,4,Marketing,Master,4,7,9
+1172,35,30-40,Male,Married,4,Medical,Master,1,6,10
+1173,24,<30,Male,Single,3,Medical,Bachelor,24,8,6
+1175,28,<30,Female,Married,1,Life Sciences,Below College,12,1,1
+1177,26,<30,Male,Married,4,Medical,Master,3,1,8
+1179,30,30-40,Male,Married,3,Marketing,Bachelor,10,1,10
+1180,40,30-40,Female,Married,2,Medical,College,26,3,16
+1182,35,30-40,Male,Divorced,3,Life Sciences,Bachelor,2,2,15
+1184,34,30-40,Male,Single,3,Medical,Bachelor,1,0,14
+1185,35,30-40,Male,Married,4,Other,Master,4,1,2
+1188,43,40-50,Female,Single,3,Marketing,Bachelor,9,8,7
+1190,32,30-40,Female,Divorced,1,Life Sciences,Below College,2,1,1
+1191,56,50+,Female,Divorced,4,Technical Degree,Master,4,4,28
+1192,29,<30,Female,Married,1,Medical,Below College,6,1,10
+1193,19,<30,Male,Single,2,Life Sciences,College,9,1,1
+1195,45,40-50,Female,Married,3,Medical,Bachelor,7,4,7
+1196,37,30-40,Female,Married,3,Life Sciences,Bachelor,1,1,14
+1198,20,<30,Male,Single,3,Life Sciences,Bachelor,3,1,2
+1200,44,40-50,Male,Single,4,Life Sciences,Master,10,1,6
+1201,53,50+,Female,Divorced,2,Medical,College,7,3,26
+1202,29,<30,Female,Married,1,Life Sciences,Below College,15,0,6
+1203,22,<30,Male,Married,4,Life Sciences,Master,3,0,1
+1204,46,40-50,Female,Married,3,Marketing,Bachelor,2,8,28
+1206,44,40-50,Male,Single,3,Life Sciences,Bachelor,17,2,6
+1207,33,30-40,Male,Married,3,Human Resources,Bachelor,2,1,5
+1210,41,40-50,Male,Divorced,2,Life Sciences,College,5,6,5
+1211,30,30-40,Male,Divorced,4,Life Sciences,Master,29,8,8
+1212,40,30-40,Male,Married,4,Medical,Master,2,5,5
+1215,50,40-50,Female,Married,3,Medical,Bachelor,2,2,32
+1216,28,<30,Male,Married,4,Medical,Master,19,1,6
+1217,46,40-50,Male,Married,2,Life Sciences,College,15,5,25
+1218,35,30-40,Male,Married,4,Life Sciences,Master,17,3,15
+1219,24,<30,Female,Married,2,Life Sciences,College,17,1,1
+1220,33,30-40,Female,Married,3,Medical,Bachelor,25,1,10
+1221,36,30-40,Male,Divorced,4,Life Sciences,Master,6,1,7
+1224,30,30-40,Male,Divorced,4,Life Sciences,Master,7,1,10
+1225,44,40-50,Male,Single,4,Other,Master,29,1,20
+1226,20,<30,Male,Single,3,Marketing,Bachelor,21,1,2
+1228,46,40-50,Male,Divorced,4,Technical Degree,Master,2,2,12
+1231,42,40-50,Male,Married,5,Medical,Doctor,2,7,10
+1233,60,50+,Male,Divorced,4,Marketing,Master,7,0,12
+1234,32,30-40,Female,Married,3,Other,Bachelor,13,1,2
+1235,32,30-40,Female,Single,2,Life Sciences,College,2,4,10
+1237,36,30-40,Female,Divorced,3,Technical Degree,Bachelor,1,2,17
+1238,33,30-40,Male,Married,3,Medical,Bachelor,9,0,15
+1239,40,30-40,Female,Divorced,3,Technical Degree,Bachelor,10,7,7
+1240,25,<30,Male,Single,4,Life Sciences,Master,10,0,5
+1241,30,30-40,Male,Married,3,Medical,Bachelor,1,0,12
+1242,42,40-50,Female,Married,5,Medical,Doctor,26,3,20
+1243,35,30-40,Female,Married,2,Marketing,College,8,4,16
+1244,27,<30,Male,Married,3,Life Sciences,Bachelor,14,1,9
+1245,54,50+,Female,Divorced,4,Life Sciences,Master,1,7,33
+1246,44,40-50,Female,Married,1,Life Sciences,Below College,2,1,10
+1248,19,<30,Female,Single,3,Medical,Bachelor,10,1,1
+1249,29,<30,Female,Divorced,3,Life Sciences,Bachelor,1,1,3
+1250,54,50+,Male,Married,3,Life Sciences,Bachelor,3,3,36
+1251,31,30-40,Male,Married,2,Medical,College,11,1,6
+1252,31,30-40,Female,Single,3,Medical,Bachelor,24,1,10
+1254,59,50+,Female,Single,3,Life Sciences,Bachelor,3,5,13
+1255,43,40-50,Male,Married,3,Life Sciences,Bachelor,3,3,25
+1256,49,40-50,Male,Married,2,Medical,College,4,2,23
+1257,36,30-40,Male,Married,3,Technical Degree,Bachelor,3,1,12
+1258,48,40-50,Male,Single,2,Technical Degree,College,2,5,7
+1259,27,<30,Male,Divorced,2,Life Sciences,College,4,1,5
+1260,29,<30,Male,Divorced,3,Life Sciences,Bachelor,7,1,6
+1263,48,40-50,Male,Single,3,Life Sciences,Bachelor,1,6,25
+1264,29,<30,Female,Divorced,3,Life Sciences,Bachelor,1,3,9
+1265,34,30-40,Female,Married,3,Technical Degree,Bachelor,20,0,2
+1267,44,40-50,Male,Married,3,Marketing,Bachelor,5,7,26
+1268,33,30-40,Male,Divorced,5,Marketing,Doctor,10,0,10
+1269,19,<30,Female,Single,3,Life Sciences,Bachelor,25,1,1
+1270,23,<30,Male,Married,2,Life Sciences,College,1,1,1
+1273,25,<30,Male,Single,1,Life Sciences,Below College,24,1,1
+1275,26,<30,Male,Single,2,Life Sciences,College,4,1,8
+1277,45,40-50,Female,Single,3,Marketing,Bachelor,2,2,26
+1278,55,50+,Male,Divorced,1,Medical,Below College,8,1,34
+1279,21,<30,Female,Single,2,Life Sciences,College,10,1,2
+1280,46,40-50,Female,Married,2,Marketing,College,4,2,26
+1281,34,30-40,Female,Single,3,Marketing,Bachelor,2,0,4
+1282,51,50+,Male,Divorced,3,Life Sciences,Bachelor,9,4,31
+1283,59,50+,Male,Single,4,Medical,Master,18,6,25
+1285,34,30-40,Female,Divorced,3,Medical,Bachelor,19,4,15
+1286,28,<30,Male,Single,4,Medical,Master,1,0,5
+1288,44,40-50,Male,Divorced,2,Life Sciences,College,4,1,26
+1289,34,30-40,Male,Married,3,Life Sciences,Bachelor,11,4,14
+1291,35,30-40,Male,Married,1,Life Sciences,Below College,6,0,4
+1292,42,40-50,Female,Married,4,Medical,Master,7,6,18
+1293,43,40-50,Female,Single,4,Marketing,Master,4,3,23
+1294,36,30-40,Female,Single,4,Life Sciences,Master,2,9,18
+1295,44,40-50,Female,Married,3,Medical,Bachelor,15,1,10
+1296,28,<30,Male,Married,3,Life Sciences,Bachelor,2,1,2
+1297,51,50+,Female,Single,2,Medical,College,6,0,8
+1298,30,30-40,Female,Single,2,Medical,College,9,7,10
+1299,29,<30,Female,Divorced,3,Technical Degree,Bachelor,7,3,10
+1301,28,<30,Male,Single,3,Technical Degree,Bachelor,1,2,5
+1303,25,<30,Female,Single,3,Medical,Bachelor,1,1,2
+1304,32,30-40,Male,Married,3,Medical,Bachelor,8,1,10
+1306,45,40-50,Female,Single,3,Medical,Bachelor,25,3,22
+1307,39,30-40,Female,Divorced,4,Medical,Master,13,6,21
+1308,58,50+,Male,Divorced,4,Life Sciences,Master,23,1,2
+1309,32,30-40,Male,Married,2,Life Sciences,College,7,1,10
+1310,39,30-40,Male,Single,3,Medical,Bachelor,23,0,6
+1311,30,30-40,Female,Married,3,Technical Degree,Bachelor,6,0,10
+1312,36,30-40,Female,Married,4,Technical Degree,Master,10,3,10
+1314,46,40-50,Female,Single,2,Life Sciences,College,1,6,10
+1315,28,<30,Female,Married,3,Life Sciences,Bachelor,1,0,10
+1317,50,40-50,Female,Married,3,Life Sciences,Bachelor,28,4,25
+1318,40,30-40,Male,Single,4,Marketing,Master,25,2,9
+1319,52,50+,Male,Single,3,Life Sciences,Bachelor,5,9,10
+1321,30,30-40,Female,Married,4,Medical,Master,17,1,9
+1322,39,30-40,Male,Single,2,Life Sciences,College,18,0,9
+1324,31,30-40,Female,Divorced,4,Life Sciences,Master,2,1,10
+1329,41,40-50,Male,Single,2,Medical,College,10,1,19
+1331,31,30-40,Female,Single,3,Life Sciences,Bachelor,1,1,3
+1333,44,40-50,Male,Married,3,Life Sciences,Bachelor,3,4,10
+1334,42,40-50,Male,Married,1,Life Sciences,Below College,2,0,21
+1336,55,50+,Female,Married,2,Medical,College,2,4,23
+1338,56,50+,Male,Single,4,Life Sciences,Master,8,6,36
+1340,40,30-40,Male,Divorced,2,Life Sciences,College,16,9,6
+1344,34,30-40,Male,Divorced,3,Life Sciences,Bachelor,9,0,10
+1346,40,30-40,Male,Single,3,Life Sciences,Bachelor,2,1,9
+1349,41,40-50,Female,Divorced,3,Marketing,Bachelor,1,0,10
+1350,35,30-40,Male,Single,4,Life Sciences,Master,4,1,9
+1352,51,50+,Male,Divorced,3,Life Sciences,Bachelor,5,1,33
+1355,38,30-40,Female,Divorced,2,Life Sciences,College,2,3,11
+1356,34,30-40,Female,Single,2,Medical,College,15,1,10
+1358,25,<30,Male,Married,1,Medical,Below College,19,3,7
+1360,58,50+,Female,Married,4,Medical,Master,7,7,31
+1361,40,30-40,Male,Married,4,Life Sciences,Master,1,3,7
+1362,36,30-40,Female,Married,3,Marketing,Bachelor,7,2,17
+1363,48,40-50,Male,Single,3,Life Sciences,Bachelor,4,1,11
+1364,27,<30,Female,Married,3,Medical,Bachelor,11,8,5
+1367,51,50+,Female,Single,2,Technical Degree,College,11,3,29
+1368,18,<30,Female,Single,3,Life Sciences,Bachelor,1,1,0
+1369,35,30-40,Female,Married,3,Medical,Bachelor,1,0,10
+1371,27,<30,Male,Single,1,Life Sciences,Below College,2,3,8
+1372,55,50+,Male,Single,4,Marketing,Master,13,6,24
+1373,56,50+,Male,Married,3,Life Sciences,Bachelor,23,4,33
+1374,34,30-40,Female,Divorced,1,Technical Degree,Below College,26,1,5
+1375,40,30-40,Female,Divorced,1,Medical,Below College,2,5,15
+1377,34,30-40,Male,Married,3,Medical,Bachelor,29,4,10
+1379,31,30-40,Female,Single,3,Life Sciences,Bachelor,2,7,3
+1380,35,30-40,Female,Married,4,Marketing,Master,18,0,5
+1382,38,30-40,Male,Divorced,3,Life Sciences,Bachelor,7,1,4
+1383,34,30-40,Female,Single,4,Technical Degree,Master,2,1,14
+1387,28,<30,Male,Married,3,Life Sciences,Bachelor,26,1,5
+1389,31,30-40,Male,Married,4,Medical,Master,22,1,10
+1390,39,30-40,Male,Married,4,Life Sciences,Master,21,3,8
+1391,51,50+,Male,Married,3,Marketing,Bachelor,2,2,14
+1392,41,40-50,Female,Divorced,3,Life Sciences,Bachelor,22,3,12
+1394,37,30-40,Male,Married,1,Life Sciences,Below College,4,7,8
+1395,33,30-40,Male,Married,1,Life Sciences,Below College,5,6,8
+1396,32,30-40,Male,Married,1,Marketing,Below College,2,0,4
+1397,39,30-40,Male,Married,2,Life Sciences,College,25,3,13
+1399,25,<30,Male,Married,1,Life Sciences,Below College,18,2,6
+1401,52,50+,Female,Married,2,Medical,College,28,2,24
+1402,43,40-50,Female,Single,3,Medical,Bachelor,6,1,20
+1403,27,<30,Female,Married,3,Marketing,Bachelor,10,1,6
+1405,27,<30,Female,Single,4,Life Sciences,Master,17,1,8
+1407,26,<30,Male,Single,1,Medical,Below College,2,0,5
+1408,42,40-50,Female,Married,3,Human Resources,Bachelor,10,0,21
+1409,52,50+,Female,Married,4,Other,Master,8,9,12
+1411,37,30-40,Female,Single,3,Medical,Bachelor,11,4,8
+1412,35,30-40,Male,Single,2,Life Sciences,College,18,2,10
+1415,25,<30,Male,Married,3,Technical Degree,Bachelor,1,4,7
+1417,26,<30,Male,Single,3,Other,Bachelor,7,0,8
+1419,29,<30,Male,Single,3,Other,Bachelor,17,1,10
+1420,49,40-50,Male,Single,2,Life Sciences,College,28,3,20
+1421,29,<30,Female,Single,1,Other,Below College,14,0,9
+1422,54,50+,Female,Single,3,Medical,Bachelor,1,6,29
+1423,58,50+,Female,Married,3,Medical,Bachelor,1,3,32
+1424,55,50+,Male,Divorced,4,Medical,Master,1,2,31
+1425,36,30-40,Female,Single,4,Marketing,Master,3,3,15
+1427,31,30-40,Female,Single,4,Life Sciences,Master,1,1,1
+1428,30,30-40,Female,Divorced,4,Marketing,Master,7,7,8
+1430,31,30-40,Female,Single,5,Life Sciences,Doctor,8,3,9
+1431,34,30-40,Male,Divorced,4,Other,Master,1,5,10
+1433,31,30-40,Female,Single,3,Life Sciences,Bachelor,8,1,1
+1434,27,<30,Male,Married,1,Life Sciences,Below College,11,0,6
+1435,36,30-40,Male,Single,4,Life Sciences,Master,4,1,10
+1436,36,30-40,Female,Married,4,Marketing,Master,16,4,11
+1438,47,40-50,Male,Married,3,Technical Degree,Bachelor,1,7,17
+1439,25,<30,Male,Married,2,Life Sciences,College,9,3,6
+1440,37,30-40,Male,Single,2,Technical Degree,College,5,0,7
+1441,56,50+,Female,Married,2,Life Sciences,College,1,2,5
+1443,47,40-50,Female,Married,4,Medical,Master,2,3,26
+1445,24,<30,Female,Married,1,Medical,Below College,4,1,5
+1446,32,30-40,Male,Married,5,Marketing,Doctor,7,4,7
+1447,34,30-40,Female,Married,3,Life Sciences,Bachelor,1,5,7
+1448,41,40-50,Male,Married,5,Medical,Doctor,5,2,7
+1449,40,30-40,Male,Divorced,4,Other,Master,9,3,11
+1453,31,30-40,Male,Divorced,2,Life Sciences,College,8,1,13
+1457,46,40-50,Male,Divorced,3,Marketing,Bachelor,9,4,28
+1458,39,30-40,Female,Single,3,Life Sciences,Bachelor,2,2,11
+1459,31,30-40,Female,Single,5,Life Sciences,Doctor,1,1,10
+1460,45,40-50,Male,Divorced,3,Medical,Bachelor,20,2,24
+1461,31,30-40,Female,Single,2,Medical,College,8,9,8
+1464,31,30-40,Male,Married,3,Life Sciences,Bachelor,2,6,7
+1465,45,40-50,Male,Married,3,Technical Degree,Bachelor,29,4,10
+1466,48,40-50,Male,Divorced,3,Marketing,Bachelor,7,4,15
+1467,34,30-40,Female,Married,4,Technical Degree,Master,9,1,2
+1468,40,30-40,Male,Divorced,1,Medical,Below College,8,2,16
+1469,28,<30,Male,Single,3,Medical,Bachelor,5,0,6
+1471,44,40-50,Male,Single,3,Life Sciences,Bachelor,5,3,7
+1472,53,50+,Male,Single,3,Medical,Bachelor,2,4,35
+1473,49,40-50,Male,Married,4,Technical Degree,Master,5,2,20
+1474,40,30-40,Male,Divorced,3,Medical,Bachelor,2,2,8
+1475,44,40-50,Male,Single,3,Life Sciences,Bachelor,20,1,6
+1477,33,30-40,Male,Married,3,Medical,Bachelor,7,0,5
+1478,34,30-40,Male,Single,3,Other,Bachelor,3,3,15
+1479,30,30-40,Male,Married,1,Life Sciences,Below College,16,8,4
+1480,42,40-50,Female,Single,2,Medical,College,9,1,12
+1481,44,40-50,Female,Married,5,Marketing,Doctor,1,7,11
+1482,30,30-40,Male,Divorced,3,Technical Degree,Bachelor,7,1,1
+1483,57,50+,Male,Married,2,Life Sciences,College,1,0,13
+1484,49,40-50,Male,Divorced,4,Life Sciences,Master,7,3,29
+1485,34,30-40,Male,Divorced,3,Medical,Bachelor,15,7,16
+1486,28,<30,Male,Married,3,Technical Degree,Bachelor,1,3,5
+1487,29,<30,Female,Single,3,Technical Degree,Bachelor,13,5,7
+1489,34,30-40,Female,Single,4,Medical,Master,24,0,16
+1492,35,30-40,Male,Married,1,Life Sciences,Below College,7,1,1
+1494,24,<30,Male,Single,3,Medical,Bachelor,9,2,4
+1495,24,<30,Female,Married,2,Life Sciences,College,13,1,1
+1496,44,40-50,Male,Single,1,Medical,Below College,2,5,16
+1497,29,<30,Male,Divorced,3,Life Sciences,Bachelor,19,1,10
+1499,30,30-40,Male,Divorced,3,Life Sciences,Bachelor,1,0,6
+1501,55,50+,Male,Married,4,Life Sciences,Master,4,0,4
+1502,33,30-40,Female,Married,4,Medical,Master,4,8,8
+1503,47,40-50,Female,Married,3,Medical,Bachelor,14,3,11
+1504,28,<30,Male,Single,2,Medical,College,2,7,8
+1506,28,<30,Male,Divorced,3,Life Sciences,Bachelor,1,1,1
+1507,28,<30,Male,Single,3,Life Sciences,Bachelor,7,0,5
+1509,49,40-50,Female,Married,2,Medical,College,3,4,10
+1513,29,<30,Female,Married,1,Life Sciences,Below College,2,0,4
+1514,28,<30,Male,Married,1,Life Sciences,Below College,29,1,8
+1515,33,30-40,Male,Single,5,Life Sciences,Doctor,8,2,14
+1516,32,30-40,Male,Single,3,Medical,Bachelor,10,2,10
+1520,54,50+,Female,Divorced,4,Medical,Master,11,3,26
+1522,29,<30,Male,Single,4,Technical Degree,Master,1,6,11
+1523,44,40-50,Male,Married,3,Life Sciences,Bachelor,28,3,24
+1525,39,30-40,Female,Single,3,Life Sciences,Bachelor,6,4,9
+1527,46,40-50,Female,Married,3,Life Sciences,Bachelor,3,8,23
+1529,35,30-40,Female,Single,3,Life Sciences,Bachelor,16,1,11
+1533,23,<30,Male,Single,1,Life Sciences,Below College,20,0,5
+1534,40,30-40,Male,Single,4,Life Sciences,Master,9,3,15
+1535,34,30-40,Male,Married,3,Technical Degree,Bachelor,1,1,10
+1537,31,30-40,Female,Single,3,Life Sciences,Bachelor,3,1,7
+1539,50,40-50,Male,Single,5,Medical,Doctor,22,1,32
+1541,34,30-40,Male,Married,2,Technical Degree,College,7,0,12
+1542,42,40-50,Male,Married,3,Medical,Bachelor,2,4,4
+1543,37,30-40,Male,Married,3,Medical,Bachelor,13,1,10
+1544,29,<30,Female,Married,1,Other,Below College,8,3,9
+1545,33,30-40,Male,Single,3,Life Sciences,Bachelor,25,1,5
+1546,45,40-50,Male,Married,3,Technical Degree,Bachelor,28,4,8
+1547,42,40-50,Male,Married,3,Life Sciences,Bachelor,2,2,24
+1548,40,30-40,Male,Married,2,Medical,College,9,0,9
+1549,33,30-40,Male,Married,4,Life Sciences,Master,28,1,15
+1550,40,30-40,Male,Single,2,Medical,College,6,1,21
+1551,24,<30,Male,Divorced,2,Technical Degree,College,21,0,2
+1552,40,30-40,Male,Divorced,2,Life Sciences,College,8,3,8
+1553,45,40-50,Male,Divorced,4,Technical Degree,Master,1,1,10
+1554,35,30-40,Female,Married,4,Life Sciences,Master,28,0,6
+1555,32,30-40,Female,Married,2,Life Sciences,College,5,3,12
+1556,36,30-40,Male,Single,4,Life Sciences,Master,2,3,7
+1557,48,40-50,Female,Divorced,4,Life Sciences,Master,16,8,18
+1558,29,<30,Male,Married,3,Life Sciences,Bachelor,9,6,5
+1560,33,30-40,Male,Married,4,Life Sciences,Master,8,2,8
+1562,30,30-40,Male,Married,3,Life Sciences,Bachelor,1,1,10
+1563,38,30-40,Male,Married,4,Human Resources,Master,10,3,10
+1564,35,30-40,Male,Single,3,Medical,Bachelor,1,1,3
+1568,30,30-40,Male,Married,4,Technical Degree,Master,29,3,9
+1569,35,30-40,Female,Divorced,3,Life Sciences,Bachelor,2,1,1
+1572,53,50+,Female,Married,5,Technical Degree,Doctor,2,0,34
+1573,38,30-40,Male,Married,3,Medical,Bachelor,2,4,7
+1574,32,30-40,Male,Married,4,Technical Degree,Master,1,4,9
+1576,48,40-50,Female,Married,4,Other,Master,15,8,10
+1577,34,30-40,Male,Single,4,Medical,Master,7,1,1
+1578,55,50+,Male,Married,5,Marketing,Doctor,26,1,36
+1580,34,30-40,Male,Married,4,Life Sciences,Master,1,9,9
+1581,26,<30,Female,Married,3,Life Sciences,Bachelor,3,1,1
+1582,38,30-40,Male,Married,3,Life Sciences,Bachelor,14,0,10
+1583,38,30-40,Female,Single,3,Life Sciences,Bachelor,16,2,8
+1585,36,30-40,Female,Single,4,Life Sciences,Master,1,6,15
+1586,29,<30,Male,Single,1,Medical,Below College,3,1,10
+1587,35,30-40,Female,Single,4,Medical,Master,10,3,10
+1588,39,30-40,Male,Married,3,Medical,Bachelor,6,2,11
+1590,29,<30,Male,Divorced,1,Life Sciences,Below College,2,1,6
+1591,50,40-50,Male,Married,3,Marketing,Bachelor,9,4,27
+1592,23,<30,Male,Married,3,Technical Degree,Bachelor,10,2,4
+1594,36,30-40,Male,Married,4,Life Sciences,Master,6,3,9
+1595,42,40-50,Male,Single,2,Other,College,9,8,24
+1596,35,30-40,Male,Married,3,Life Sciences,Bachelor,28,1,10
+1597,34,30-40,Male,Married,4,Technical Degree,Master,10,1,8
+1598,40,30-40,Female,Married,2,Life Sciences,College,14,1,5
+1599,43,40-50,Male,Divorced,3,Technical Degree,Bachelor,27,5,8
+1601,35,30-40,Male,Married,2,Life Sciences,College,7,1,1
+1602,46,40-50,Male,Single,4,Life Sciences,Master,1,1,27
+1604,28,<30,Male,Married,3,Medical,Bachelor,24,1,1
+1605,22,<30,Female,Married,2,Other,College,26,1,4
+1606,50,40-50,Male,Married,5,Medical,Doctor,20,2,32
+1607,32,30-40,Female,Married,4,Other,Master,5,3,6
+1608,44,40-50,Female,Divorced,3,Medical,Bachelor,7,0,23
+1609,30,30-40,Male,Married,3,Medical,Bachelor,7,1,6
+1611,45,40-50,Female,Single,5,Medical,Doctor,5,1,10
+1612,45,40-50,Male,Married,3,Marketing,Bachelor,26,1,10
+1613,31,30-40,Male,Single,4,Other,Master,2,7,10
+1614,36,30-40,Female,Married,4,Life Sciences,Master,12,9,7
+1615,34,30-40,Male,Divorced,4,Life Sciences,Master,10,1,9
+1617,49,40-50,Female,Married,4,Life Sciences,Master,25,1,10
+1618,39,30-40,Male,Married,5,Medical,Doctor,10,2,10
+1619,27,<30,Male,Divorced,3,Other,Bachelor,19,1,7
+1621,35,30-40,Male,Married,5,Life Sciences,Doctor,18,1,16
+1622,28,<30,Female,Divorced,3,Medical,Bachelor,27,0,6
+1623,21,<30,Male,Single,1,Medical,Below College,5,1,3
+1624,18,<30,Female,Single,2,Medical,College,3,1,0
+1625,47,40-50,Female,Married,4,Life Sciences,Master,26,3,27
+1627,39,30-40,Male,Divorced,2,Medical,College,3,0,11
+1628,40,30-40,Female,Married,3,Life Sciences,Bachelor,15,1,18
+1630,35,30-40,Female,Married,4,Life Sciences,Master,8,1,15
+1631,37,30-40,Male,Married,3,Life Sciences,Bachelor,19,3,9
+1633,39,30-40,Female,Single,3,Medical,Bachelor,4,0,10
+1635,45,40-50,Female,Divorced,2,Other,College,2,1,10
+1638,38,30-40,Female,Married,2,Medical,College,2,3,10
+1639,35,30-40,Male,Married,3,Medical,Bachelor,10,9,15
+1640,37,30-40,Female,Married,3,Medical,Bachelor,10,1,8
+1641,40,30-40,Female,Single,3,Life Sciences,Bachelor,16,6,18
+1642,44,40-50,Male,Married,5,Human Resources,Doctor,1,4,14
+1644,48,40-50,Male,Married,5,Medical,Doctor,4,2,23
+1645,35,30-40,Male,Divorced,2,Medical,College,15,6,7
+1646,24,<30,Female,Single,1,Technical Degree,Below College,2,1,6
+1647,27,<30,Female,Married,3,Medical,Bachelor,8,7,5
+1648,27,<30,Male,Single,3,Medical,Bachelor,2,2,6
+1649,40,30-40,Male,Single,3,Life Sciences,Bachelor,7,3,10
+1650,29,<30,Male,Single,3,Medical,Bachelor,10,9,8
+1651,36,30-40,Female,Married,4,Life Sciences,Master,5,4,9
+1653,25,<30,Male,Divorced,1,Life Sciences,Below College,2,1,7
+1654,39,30-40,Male,Married,3,Medical,Bachelor,12,4,7
+1655,49,40-50,Female,Married,4,Other,Master,22,3,27
+1656,50,40-50,Female,Divorced,5,Life Sciences,Doctor,17,5,19
+1657,20,<30,Female,Single,3,Medical,Bachelor,2,1,2
+1658,34,30-40,Female,Divorced,3,Life Sciences,Bachelor,3,1,11
+1659,36,30-40,Male,Single,3,Life Sciences,Bachelor,7,2,15
+1661,49,40-50,Female,Married,1,Life Sciences,Below College,6,2,30
+1662,36,30-40,Female,Married,4,Medical,Master,1,0,4
+1664,36,30-40,Male,Divorced,2,Life Sciences,College,3,6,13
+1665,54,50+,Female,Married,5,Medical,Doctor,22,3,36
+1666,43,40-50,Male,Married,2,Life Sciences,College,15,1,14
+1667,35,30-40,Male,Single,4,Other,Master,12,3,13
+1668,38,30-40,Male,Married,3,Life Sciences,Bachelor,1,7,19
+1669,29,<30,Male,Divorced,3,Medical,Bachelor,5,1,10
+1670,33,30-40,Male,Divorced,4,Medical,Master,2,1,6
+1671,32,30-40,Male,Divorced,3,Medical,Bachelor,2,0,10
+1673,31,30-40,Female,Married,4,Life Sciences,Master,5,1,10
+1674,49,40-50,Female,Divorced,3,Medical,Bachelor,16,4,17
+1675,38,30-40,Female,Single,3,Medical,Bachelor,2,1,4
+1676,47,40-50,Female,Divorced,4,Life Sciences,Master,2,6,29
+1677,49,40-50,Male,Single,3,Life Sciences,Bachelor,1,4,23
+1678,41,40-50,Male,Single,2,Life Sciences,College,23,3,21
+1680,20,<30,Male,Single,1,Life Sciences,Below College,9,1,2
+1681,33,30-40,Female,Divorced,3,Life Sciences,Bachelor,16,1,7
+1682,36,30-40,Male,Married,4,Life Sciences,Master,26,6,10
+1683,44,40-50,Female,Divorced,3,Life Sciences,Bachelor,1,4,8
+1684,23,<30,Male,Single,1,Medical,Below College,8,1,5
+1687,38,30-40,Female,Married,2,Medical,College,4,7,7
+1689,53,50+,Male,Married,4,Medical,Master,24,3,11
+1691,48,40-50,Female,Married,2,Medical,College,7,2,19
+1692,32,30-40,Male,Single,4,Life Sciences,Master,2,1,1
+1693,26,<30,Male,Single,3,Medical,Bachelor,7,1,7
+1694,55,50+,Male,Divorced,3,Technical Degree,Bachelor,22,5,8
+1696,34,30-40,Male,Married,2,Medical,College,5,1,15
+1697,60,50+,Male,Divorced,4,Medical,Master,1,3,19
+1698,33,30-40,Male,Married,3,Medical,Bachelor,21,1,14
+1700,37,30-40,Male,Divorced,4,Medical,Master,1,1,6
+1701,34,30-40,Female,Married,3,Life Sciences,Bachelor,19,1,10
+1702,23,<30,Male,Divorced,3,Life Sciences,Bachelor,7,1,3
+1703,44,40-50,Female,Married,3,Life Sciences,Bachelor,2,1,9
+1704,35,30-40,Male,Single,4,Medical,Master,2,0,6
+1706,43,40-50,Male,Married,3,Medical,Bachelor,2,1,10
+1707,24,<30,Male,Married,3,Medical,Bachelor,9,1,5
+1708,41,40-50,Male,Single,3,Marketing,Bachelor,6,1,10
+1709,29,<30,Female,Married,4,Medical,Master,9,9,9
+1710,36,30-40,Female,Single,4,Life Sciences,Master,2,3,17
+1712,45,40-50,Male,Married,1,Life Sciences,Below College,1,3,25
+1714,24,<30,Male,Married,1,Human Resources,Below College,22,1,1
+1716,47,40-50,Male,Married,3,Life Sciences,Bachelor,9,7,25
+1718,26,<30,Male,Married,4,Medical,Master,17,1,3
+1719,45,40-50,Female,Single,2,Technical Degree,College,28,1,21
+1720,32,30-40,Male,Married,3,Life Sciences,Bachelor,10,6,10
+1721,31,30-40,Male,Married,4,Life Sciences,Master,2,1,6
+1722,41,40-50,Male,Married,3,Human Resources,Bachelor,4,6,10
+1724,40,30-40,Female,Married,2,Life Sciences,College,8,2,18
+1725,24,<30,Male,Divorced,1,Medical,Below College,29,1,6
+1727,46,40-50,Male,Single,4,Life Sciences,Master,13,6,19
+1728,35,30-40,Male,Married,4,Life Sciences,Master,27,2,17
+1729,30,30-40,Male,Married,1,Life Sciences,Below College,16,1,10
+1731,47,40-50,Male,Married,4,Marketing,Master,2,7,4
+1732,46,40-50,Male,Divorced,3,Life Sciences,Bachelor,2,4,13
+1733,36,30-40,Male,Divorced,5,Marketing,Doctor,13,5,16
+1734,32,30-40,Male,Single,2,Life Sciences,College,1,6,10
+1735,23,<30,Female,Single,1,Medical,Below College,4,1,3
+1736,31,30-40,Female,Single,1,Technical Degree,Below College,24,2,9
+1737,39,30-40,Male,Married,3,Life Sciences,Bachelor,1,1,9
+1739,32,30-40,Male,Married,3,Life Sciences,Bachelor,19,3,10
+1740,40,30-40,Male,Single,4,Medical,Master,7,1,21
+1744,45,40-50,Female,Married,3,Life Sciences,Bachelor,4,4,9
+1745,30,30-40,Female,Single,4,Technical Degree,Master,2,0,10
+1746,24,<30,Male,Married,3,Medical,Bachelor,10,0,3
+1747,30,30-40,Female,Divorced,3,Human Resources,Bachelor,8,6,6
+1749,31,30-40,Male,Married,3,Technical Degree,Bachelor,5,1,6
+1751,27,<30,Female,Single,3,Medical,Bachelor,8,1,6
+1752,29,<30,Female,Single,3,Marketing,Bachelor,9,1,2
+1753,29,<30,Male,Single,3,Life Sciences,Bachelor,1,8,10
+1754,30,30-40,Male,Divorced,2,Marketing,College,15,2,12
+1755,34,30-40,Male,Married,4,Medical,Master,2,0,6
+1756,33,30-40,Female,Single,3,Marketing,Bachelor,2,8,13
+1757,49,40-50,Female,Single,4,Marketing,Master,11,3,8
+1758,33,30-40,Female,Single,3,Life Sciences,Bachelor,16,2,11
+1760,38,30-40,Female,Married,2,Medical,College,2,4,9
+1761,31,30-40,Male,Married,4,Marketing,Master,16,2,10
+1762,29,<30,Female,Divorced,3,Technical Degree,Bachelor,4,1,1
+1763,30,30-40,Male,Married,3,Life Sciences,Bachelor,16,3,10
+1764,32,30-40,Male,Single,4,Technical Degree,Master,5,2,12
+1766,38,30-40,Male,Married,3,Medical,Bachelor,18,3,15
+1767,43,40-50,Male,Married,3,Technical Degree,Bachelor,17,9,6
+1768,42,40-50,Male,Divorced,3,Medical,Bachelor,12,8,7
+1770,55,50+,Male,Married,3,Medical,Bachelor,2,8,34
+1771,33,30-40,Male,Divorced,3,Technical Degree,Bachelor,4,5,11
+1772,41,40-50,Male,Divorced,4,Life Sciences,Master,9,1,5
+1774,34,30-40,Male,Divorced,3,Life Sciences,Bachelor,10,1,15
+1775,53,50+,Female,Married,4,Medical,Master,1,4,27
+1778,43,40-50,Male,Single,3,Life Sciences,Bachelor,2,0,10
+1779,34,30-40,Female,Single,2,Life Sciences,College,3,5,6
+1780,21,<30,Male,Single,1,Marketing,Below College,7,1,1
+1782,38,30-40,Female,Married,2,Other,College,6,1,5
+1783,22,<30,Female,Married,1,Medical,Below College,8,1,1
+1784,31,30-40,Female,Married,4,Marketing,Master,29,1,13
+1786,51,50+,Female,Married,3,Technical Degree,Bachelor,3,2,15
+1787,37,30-40,Male,Married,2,Marketing,College,9,1,5
+1789,46,40-50,Male,Divorced,4,Medical,Master,2,7,24
+1790,36,30-40,Male,Married,3,Life Sciences,Bachelor,10,7,15
+1792,44,40-50,Male,Divorced,2,Medical,College,1,1,6
+1794,37,30-40,Male,Divorced,2,Other,College,8,2,19
+1797,35,30-40,Male,Single,3,Life Sciences,Bachelor,27,1,10
+1798,33,30-40,Male,Married,4,Life Sciences,Master,8,6,14
+1799,28,<30,Male,Married,3,Life Sciences,Bachelor,1,1,5
+1800,39,30-40,Male,Single,1,Medical,Below College,10,7,9
+1801,46,40-50,Male,Single,2,Life Sciences,College,26,8,6
+1802,40,30-40,Female,Married,2,Life Sciences,College,2,4,7
+1803,42,40-50,Male,Married,3,Medical,Bachelor,13,5,10
+1804,35,30-40,Male,Divorced,2,Medical,College,2,2,15
+1805,38,30-40,Male,Divorced,3,Human Resources,Bachelor,2,5,13
+1807,34,30-40,Male,Married,4,Life Sciences,Master,9,4,11
+1809,37,30-40,Male,Single,4,Medical,Master,10,1,10
+1812,39,30-40,Male,Divorced,3,Life Sciences,Bachelor,20,2,7
+1813,43,40-50,Male,Single,3,Life Sciences,Bachelor,9,4,7
+1814,41,40-50,Male,Single,3,Life Sciences,Bachelor,5,3,11
+1815,41,40-50,Female,Divorced,1,Marketing,Below College,4,0,23
+1816,30,30-40,Female,Single,3,Medical,Bachelor,10,9,9
+1818,26,<30,Female,Married,2,Medical,College,20,0,6
+1821,46,40-50,Female,Married,2,Medical,College,21,4,13
+1822,40,30-40,Female,Divorced,3,Life Sciences,Bachelor,1,4,12
+1823,34,30-40,Male,Married,2,Technical Degree,College,8,1,10
+1824,58,50+,Male,Divorced,3,Medical,Bachelor,2,4,37
+1826,35,30-40,Male,Married,4,Medical,Master,23,0,6
+1827,47,40-50,Female,Divorced,3,Life Sciences,Bachelor,4,8,28
+1829,40,30-40,Female,Divorced,3,Life Sciences,Bachelor,12,2,15
+1830,54,50+,Female,Married,4,Medical,Master,7,4,14
+1833,31,30-40,Female,Married,4,Marketing,Master,7,2,9
+1834,28,<30,Female,Married,3,Medical,Bachelor,1,1,3
+1835,38,30-40,Female,Married,4,Marketing,Master,2,2,20
+1836,26,<30,Male,Single,3,Medical,Bachelor,10,1,5
+1837,58,50+,Male,Married,4,Life Sciences,Master,15,2,23
+1839,18,<30,Female,Single,3,Medical,Bachelor,14,1,0
+1842,31,30-40,Male,Married,5,Human Resources,Doctor,18,0,2
+1844,29,<30,Male,Divorced,3,Human Resources,Bachelor,13,4,4
+1845,45,40-50,Female,Married,4,Life Sciences,Master,2,4,10
+1847,36,30-40,Female,Married,4,Other,Master,2,4,15
+1849,43,40-50,Male,Married,4,Life Sciences,Master,2,1,7
+1850,27,<30,Female,Single,2,Life Sciences,College,5,0,6
+1852,29,<30,Male,Married,1,Medical,Below College,20,1,11
+1853,32,30-40,Male,Single,4,Marketing,Master,10,8,4
+1854,42,40-50,Male,Married,4,Technical Degree,Master,10,3,10
+1856,47,40-50,Female,Single,4,Life Sciences,Master,9,4,7
+1857,46,40-50,Male,Divorced,2,Life Sciences,College,2,3,12
+1858,28,<30,Male,Divorced,2,Life Sciences,College,1,1,3
+1859,29,<30,Male,Divorced,1,Life Sciences,Below College,29,8,11
+1860,42,40-50,Male,Single,3,Life Sciences,Bachelor,8,4,8
+1862,32,30-40,Male,Single,4,Marketing,Master,2,7,7
+1863,46,40-50,Female,Divorced,3,Technical Degree,Bachelor,3,2,25
+1864,27,<30,Female,Married,1,Medical,Below College,23,1,9
+1865,29,<30,Male,Married,1,Medical,Below College,6,1,1
+1866,43,40-50,Female,Married,3,Medical,Bachelor,6,7,21
+1867,48,40-50,Male,Married,3,Life Sciences,Bachelor,10,4,29
+1868,29,<30,Male,Single,2,Life Sciences,College,24,1,1
+1869,46,40-50,Female,Married,3,Life Sciences,Bachelor,10,5,14
+1870,27,<30,Female,Married,3,Life Sciences,Bachelor,15,0,8
+1871,39,30-40,Male,Divorced,4,Other,Master,19,8,7
+1873,55,50+,Male,Married,4,Technical Degree,Master,2,8,19
+1875,28,<30,Female,Married,3,Medical,Bachelor,3,1,1
+1876,30,30-40,Male,Single,3,Medical,Bachelor,9,1,1
+1878,22,<30,Male,Single,1,Life Sciences,Below College,7,1,1
+1880,36,30-40,Female,Married,4,Technical Degree,Master,10,1,10
+1881,31,30-40,Male,Divorced,3,Life Sciences,Bachelor,20,1,10
+1882,34,30-40,Male,Married,3,Life Sciences,Bachelor,4,2,9
+1883,29,<30,Male,Single,3,Life Sciences,Bachelor,7,3,11
+1885,37,30-40,Male,Married,4,Medical,Master,7,5,16
+1886,35,30-40,Female,Married,2,Other,College,16,0,4
+1888,45,40-50,Female,Married,2,Life Sciences,College,25,0,10
+1890,36,30-40,Male,Single,1,Human Resources,Below College,2,1,10
+1892,40,30-40,Male,Divorced,4,Life Sciences,Master,1,2,22
+1893,26,<30,Female,Married,2,Life Sciences,College,1,1,1
+1898,27,<30,Female,Single,2,Medical,College,2,0,9
+1900,48,40-50,Female,Divorced,3,Medical,Bachelor,22,3,24
+1903,44,40-50,Male,Married,4,Life Sciences,Master,1,2,10
+1905,34,30-40,Male,Married,4,Technical Degree,Master,16,1,5
+1907,56,50+,Male,Single,2,Life Sciences,College,24,1,5
+1908,36,30-40,Male,Married,2,Marketing,College,17,2,12
+1909,41,40-50,Female,Married,3,Marketing,Bachelor,8,5,14
+1911,42,40-50,Male,Married,3,Medical,Bachelor,6,9,18
+1912,31,30-40,Female,Divorced,2,Medical,College,10,2,8
+1915,34,30-40,Female,Married,1,Medical,Below College,3,3,9
+1916,31,30-40,Female,Divorced,3,Medical,Bachelor,4,8,4
+1918,26,<30,Male,Married,3,Other,Bachelor,6,0,8
+1922,45,40-50,Male,Single,4,Medical,Master,1,4,12
+1924,33,30-40,Male,Single,4,Marketing,Master,10,1,10
+1927,28,<30,Male,Married,2,Life Sciences,College,1,1,7
+1928,29,<30,Male,Single,3,Technical Degree,Bachelor,24,1,1
+1929,39,30-40,Female,Married,4,Life Sciences,Master,21,6,10
+1931,27,<30,Male,Married,4,Technical Degree,Master,2,1,6
+1932,34,30-40,Male,Married,4,Other,Master,22,1,16
+1933,28,<30,Female,Single,2,Marketing,College,13,3,6
+1934,47,40-50,Male,Married,4,Technical Degree,Master,14,8,16
+1935,56,50+,Female,Married,5,Marketing,Doctor,11,4,6
+1936,39,30-40,Male,Married,2,Medical,College,9,1,10
+1937,38,30-40,Female,Divorced,3,Medical,Bachelor,8,1,20
+1938,58,50+,Female,Married,3,Life Sciences,Bachelor,21,4,29
+1939,32,30-40,Female,Single,2,Life Sciences,College,5,3,8
+1940,38,30-40,Male,Divorced,2,Life Sciences,College,9,2,10
+1941,49,40-50,Male,Married,1,Life Sciences,Below College,2,3,28
+1943,42,40-50,Male,Divorced,4,Marketing,Master,12,3,14
+1944,27,<30,Female,Married,3,Human Resources,Bachelor,22,1,1
+1945,35,30-40,Male,Married,4,Medical,Master,18,0,6
+1947,28,<30,Male,Single,3,Medical,Bachelor,16,1,5
+1948,31,30-40,Male,Divorced,2,Medical,College,3,1,4
+1949,36,30-40,Male,Married,4,Life Sciences,Master,9,1,5
+1950,34,30-40,Male,Single,3,Marketing,Bachelor,1,1,14
+1951,34,30-40,Male,Divorced,4,Medical,Master,13,1,9
+1952,26,<30,Male,Single,3,Medical,Bachelor,1,0,8
+1954,29,<30,Male,Married,3,Life Sciences,Bachelor,1,0,6
+1955,32,30-40,Female,Divorced,4,Medical,Master,15,5,9
+1956,31,30-40,Male,Married,3,Life Sciences,Bachelor,1,1,10
+1960,28,<30,Male,Divorced,3,Technical Degree,Bachelor,17,5,6
+1961,38,30-40,Male,Single,3,Life Sciences,Bachelor,1,4,20
+1962,35,30-40,Female,Married,4,Life Sciences,Master,7,1,10
+1965,27,<30,Male,Single,3,Marketing,Bachelor,9,1,7
+1966,32,30-40,Male,Single,4,Life Sciences,Master,5,8,8
+1967,31,30-40,Male,Married,4,Marketing,Master,26,1,10
+1968,53,50+,Male,Single,4,Life Sciences,Master,24,6,15
+1969,54,50+,Female,Married,2,Life Sciences,College,9,3,9
+1970,33,30-40,Male,Divorced,2,Life Sciences,College,7,1,9
+1971,43,40-50,Male,Married,3,Life Sciences,Bachelor,11,1,10
+1972,38,30-40,Male,Married,4,Other,Master,1,0,7
+1973,55,50+,Male,Married,4,Human Resources,Master,26,4,35
+1974,31,30-40,Female,Divorced,1,Medical,Below College,2,1,1
+1975,39,30-40,Male,Single,4,Marketing,Master,15,0,21
+1976,42,40-50,Male,Single,2,Life Sciences,College,23,1,20
+1979,31,30-40,Female,Married,3,Medical,Bachelor,10,4,13
+1980,54,50+,Female,Single,3,Medical,Bachelor,10,6,9
+1981,24,<30,Male,Single,2,Life Sciences,College,1,1,4
+1982,23,<30,Male,Single,2,Other,College,12,1,5
+1985,40,30-40,Female,Married,3,Technical Degree,Bachelor,11,1,10
+1986,40,30-40,Female,Married,2,Marketing,College,2,3,15
+1987,25,<30,Female,Married,3,Human Resources,Bachelor,2,4,6
+1989,30,30-40,Male,Married,2,Medical,College,1,1,12
+1992,25,<30,Male,Divorced,1,Other,Below College,2,6,7
+1993,47,40-50,Male,Single,3,Medical,Bachelor,25,2,25
+1994,33,30-40,Male,Divorced,2,Medical,College,1,1,1
+1995,38,30-40,Male,Married,4,Life Sciences,Master,1,0,16
+1996,31,30-40,Male,Married,2,Life Sciences,College,2,0,3
+1997,38,30-40,Male,Married,4,Life Sciences,Master,6,2,10
+1998,42,40-50,Male,Divorced,4,Life Sciences,Master,18,6,9
+1999,41,40-50,Male,Married,3,Life Sciences,Bachelor,1,3,12
+2000,47,40-50,Female,Married,1,Medical,Below College,1,0,14
+2003,35,30-40,Male,Married,4,Medical,Master,11,7,5
+2007,22,<30,Male,Single,2,Life Sciences,College,1,0,4
+2008,35,30-40,Male,Single,4,Medical,Master,9,1,10
+2009,33,30-40,Female,Married,2,Medical,College,15,0,10
+2010,32,30-40,Female,Single,4,Life Sciences,Master,29,1,6
+2012,40,30-40,Male,Married,4,Life Sciences,Master,1,8,8
+2013,32,30-40,Male,Married,4,Medical,Master,1,0,3
+2014,39,30-40,Male,Single,1,Life Sciences,Below College,24,7,18
+2015,38,30-40,Female,Married,3,Medical,Bachelor,10,3,20
+2016,32,30-40,Female,Married,4,Marketing,Master,1,1,14
+2017,37,30-40,Female,Married,3,Life Sciences,Bachelor,10,1,16
+2018,25,<30,Female,Divorced,2,Other,College,8,0,6
+2019,52,50+,Male,Divorced,4,Life Sciences,Master,29,2,16
+2020,44,40-50,Male,Single,3,Medical,Bachelor,1,6,6
+2021,21,<30,Male,Single,1,Medical,Below College,5,1,2
+2022,39,30-40,Male,Single,3,Life Sciences,Bachelor,9,2,21
+2023,23,<30,Male,Married,3,Marketing,Bachelor,9,1,1
+2024,36,30-40,Female,Married,3,Medical,Bachelor,3,0,10
+2025,36,30-40,Female,Divorced,2,Life Sciences,College,4,7,18
+2026,56,50+,Male,Divorced,4,Life Sciences,Master,1,1,13
+2027,29,<30,Male,Married,4,Medical,Master,1,9,4
+2031,42,40-50,Male,Married,3,Life Sciences,Bachelor,2,5,24
+2032,56,50+,Male,Married,2,Technical Degree,College,7,8,14
+2034,41,40-50,Female,Married,4,Life Sciences,Master,28,0,21
+2035,34,30-40,Female,Married,3,Marketing,Bachelor,28,1,8
+2036,36,30-40,Male,Divorced,4,Marketing,Master,15,1,15
+2037,41,40-50,Male,Divorced,3,Life Sciences,Bachelor,3,2,14
+2038,32,30-40,Male,Single,3,Technical Degree,Bachelor,2,1,4
+2040,35,30-40,Female,Single,4,Life Sciences,Master,26,1,9
+2041,38,30-40,Female,Married,2,Life Sciences,College,10,1,10
+2044,50,40-50,Male,Divorced,4,Life Sciences,Master,1,7,12
+2045,36,30-40,Female,Married,4,Marketing,Master,11,4,8
+2046,45,40-50,Female,Single,3,Life Sciences,Bachelor,20,8,8
+2048,40,30-40,Male,Single,4,Life Sciences,Master,2,2,8
+2049,35,30-40,Male,Married,4,Life Sciences,Master,18,1,10
+2051,40,30-40,Female,Married,4,Medical,Master,2,2,20
+2052,35,30-40,Female,Married,4,Life Sciences,Master,1,1,4
+2053,29,<30,Male,Married,2,Other,College,13,4,10
+2054,29,<30,Female,Single,4,Medical,Master,28,1,5
+2055,50,40-50,Male,Divorced,3,Marketing,Bachelor,28,4,20
+2056,39,30-40,Female,Married,1,Marketing,Below College,24,0,21
+2057,31,30-40,Male,Single,3,Medical,Bachelor,5,0,10
+2060,26,<30,Female,Single,3,Other,Bachelor,5,0,5
+2061,36,30-40,Male,Married,2,Medical,College,23,4,17
+2062,39,30-40,Male,Married,1,Medical,Below College,6,4,9
+2064,27,<30,Male,Married,3,Life Sciences,Bachelor,4,1,6
+2065,49,40-50,Male,Married,3,Medical,Bachelor,2,2,17
+2068,34,30-40,Male,Married,3,Medical,Bachelor,8,2,6
